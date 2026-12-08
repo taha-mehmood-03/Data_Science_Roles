@@ -1,14 +1,36 @@
 [
   {
-    "job_title": "Applied Scientist, Internal Audit",
+    "job_title": "Data Scientist II, Customer Delivery Experience Science",
     "employer_name": "Amazon",
-    "job_city": "Arlington",
-    "job_state": "VA",
-    "job_description": "Data Science job for the role Applied Scientist, Internal Audit at Arlington, VA, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10620661/applied-scientist-internal-audit",
-    "job_posted_at": "2026-12-04T14:44:15.807Z",
-    "job_posted_at_datetime_utc": "2026-12-04T14:44:15.807Z",
-    "id": "amazon-applied-scientist-internal-audit-arlington"
+    "job_city": "Bellevue",
+    "job_state": "WA",
+    "job_description": "Data Science job for the role Data Scientist II, Customer Delivery Experience Science at Bellevue, WA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10622637/data-scientist-ii-customer-delivery-experience-science",
+    "job_posted_at": "2026-12-07T20:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-07T20:58:39.697Z",
+    "id": "amazon-data-scientist-ii-customer-delivery-experience-science-bellevue"
+  },
+  {
+    "job_title": "Data Scientist, Vehicle Development & Technology",
+    "employer_name": "Amazon",
+    "job_city": "Bellevue",
+    "job_state": "WA",
+    "job_description": "Data Science job for the role Data Scientist, Vehicle Development & Technology at Bellevue, WA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10494815/data-scientist-vehicle-development-technology",
+    "job_posted_at": "2026-12-07T18:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-07T18:58:39.697Z",
+    "id": "amazon-data-scientist-vehicle-development-technology-bellevue"
+  },
+  {
+    "job_title": "Data Scientist II, PubTech Data, Insights & Analytics",
+    "employer_name": "Amazon",
+    "job_city": "Seattle",
+    "job_state": "WA",
+    "job_description": "Data Science job for the role Data Scientist II, PubTech Data, Insights & Analytics at Seattle, WA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10622199/data-scientist-ii-pubtech-data-insights-analytics",
+    "job_posted_at": "2026-12-07T16:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-07T16:58:39.697Z",
+    "id": "amazon-data-scientist-ii-pubtech-data-insights-analytics-seattle"
   },
   {
     "job_title": "Data Engineer II",
@@ -17,86 +39,20 @@
     "job_state": "TX",
     "job_description": "Data Science job for the role Data Engineer II at Austin, TX, USA",
     "job_apply_link": "https://amazon.jobs/en-gb/jobs/10621166/data-engineer-ii",
-    "job_posted_at": "2026-12-04T14:44:15.806Z",
-    "job_posted_at_datetime_utc": "2026-12-04T14:44:15.806Z",
+    "job_posted_at": "2026-12-05T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-05T03:58:39.697Z",
     "id": "amazon-data-engineer-ii-austin"
   },
   {
-    "job_title": "Ontologist, Product Knowledge",
+    "job_title": "Applied Scientist, Internal Audit",
     "employer_name": "Amazon",
-    "job_city": "Seattle",
-    "job_state": "WA",
-    "job_description": "Data Science job for the role Ontologist, Product Knowledge at Seattle, WA, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10476837/ontologist-product-knowledge",
-    "job_posted_at": "2026-12-03T14:44:15.807Z",
-    "job_posted_at_datetime_utc": "2026-12-03T14:44:15.807Z",
-    "id": "amazon-ontologist-product-knowledge-seattle"
-  },
-  {
-    "job_title": "Strategic Supply and Inventory Planning Manager",
-    "employer_name": "Amazon",
-    "job_city": "Seattle",
-    "job_state": "WA",
-    "job_description": "Data Science job for the role Strategic Supply and Inventory Planning Manager at Seattle, WA, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10620156/strategic-supply-and-inventory-planning-manager",
-    "job_posted_at": "2026-12-03T14:44:15.807Z",
-    "job_posted_at_datetime_utc": "2026-12-03T14:44:15.807Z",
-    "id": "amazon-strategic-supply-and-inventory-planning-manager-seattle"
-  },
-  {
-    "job_title": "Escalation Manager , Payments and Fraud Prevention Escalations",
-    "employer_name": "Amazon",
-    "job_city": "Seattle",
-    "job_state": "WA",
-    "job_description": "Data Science job for the role Escalation Manager , Payments and Fraud Prevention Escalations at Seattle, WA, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10599267/escalation-manager-payments-and-fraud-prevention-escalations",
-    "job_posted_at": "2026-12-03T14:44:15.807Z",
-    "job_posted_at_datetime_utc": "2026-12-03T14:44:15.807Z",
-    "id": "amazon-escalation-manager-payments-and-fraud-prevention-escalations-seattle"
-  },
-  {
-    "job_title": "Applied Scientist II, US Prime and Marketing Tech",
-    "employer_name": "Amazon",
-    "job_city": "Seattle",
-    "job_state": "WA",
-    "job_description": "Data Science job for the role Applied Scientist II, US Prime and Marketing Tech at Seattle, WA, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10594809/applied-scientist-ii-us-prime-and-marketing-tech",
-    "job_posted_at": "2026-12-03T14:44:15.807Z",
-    "job_posted_at_datetime_utc": "2026-12-03T14:44:15.807Z",
-    "id": "amazon-applied-scientist-ii-us-prime-and-marketing-tech-seattle"
-  },
-  {
-    "job_title": "BIE, External Fulfillment, External Fulfillment",
-    "employer_name": "Amazon",
-    "job_city": "Bellevue",
-    "job_state": "WA",
-    "job_description": "Data Science job for the role BIE, External Fulfillment, External Fulfillment at Bellevue, WA, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10433566/bie-external-fulfillment-external-fulfillment",
-    "job_posted_at": "2026-12-03T14:44:15.806Z",
-    "job_posted_at_datetime_utc": "2026-12-03T14:44:15.806Z",
-    "id": "amazon-bie-external-fulfillment-external-fulfillment-bellevue"
-  },
-  {
-    "job_title": "Data Scientist, LM Planning, LM Science & Analytics Automation",
-    "employer_name": "Amazon",
-    "job_city": "Bellevue",
-    "job_state": "WA",
-    "job_description": "Data Science job for the role Data Scientist, LM Planning, LM Science & Analytics Automation at Bellevue, WA, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10510852/data-scientist-lm-planning-lm-science-analytics-automation",
-    "job_posted_at": "2026-12-03T14:44:15.806Z",
-    "job_posted_at_datetime_utc": "2026-12-03T14:44:15.806Z",
-    "id": "amazon-data-scientist-lm-planning-lm-science-analytics-automation-bellevue"
-  },
-  {
-    "job_title": "Data Scientist, NACP Analytics, NACP Analytics",
-    "employer_name": "Amazon",
-    "job_city": "Bellevue",
-    "job_state": "WA",
-    "job_description": "Data Science job for the role Data Scientist, NACP Analytics, NACP Analytics at Bellevue, WA, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10468289/data-scientist-nacp-analytics-nacp-analytics",
-    "job_posted_at": "2026-12-03T14:44:15.806Z",
-    "job_posted_at_datetime_utc": "2026-12-03T14:44:15.806Z",
-    "id": "amazon-data-scientist-nacp-analytics-nacp-analytics-bellevue"
+    "job_city": "Arlington",
+    "job_state": "VA",
+    "job_description": "Data Science job for the role Applied Scientist, Internal Audit at Arlington, VA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10620661/applied-scientist-internal-audit",
+    "job_posted_at": "2026-12-05T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-05T03:58:39.697Z",
+    "id": "amazon-applied-scientist-internal-audit-arlington"
   },
   {
     "job_title": "Data Scientist, Fleet Planning , Global Fleet Products",
@@ -105,8 +61,8 @@
     "job_state": "WA",
     "job_description": "Data Science job for the role Data Scientist, Fleet Planning , Global Fleet Products at Bellevue, WA, USA",
     "job_apply_link": "https://amazon.jobs/en-gb/jobs/10586988/data-scientist-fleet-planning-global-fleet-products",
-    "job_posted_at": "2026-12-03T14:44:15.806Z",
-    "job_posted_at_datetime_utc": "2026-12-03T14:44:15.806Z",
+    "job_posted_at": "2026-12-04T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-04T03:58:39.697Z",
     "id": "amazon-data-scientist-fleet-planning-global-fleet-products-bellevue"
   },
   {
@@ -116,9 +72,31 @@
     "job_state": "CA",
     "job_description": "Data Science job for the role Data Scientist, Amazon Private Brands, PBI Selection Guidance at San Diego, CA, USA",
     "job_apply_link": "https://amazon.jobs/en-gb/jobs/10602517/data-scientist-amazon-private-brands-pbi-selection-guidance",
-    "job_posted_at": "2026-12-03T14:44:15.806Z",
-    "job_posted_at_datetime_utc": "2026-12-03T14:44:15.806Z",
+    "job_posted_at": "2026-12-04T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-04T03:58:39.697Z",
     "id": "amazon-data-scientist-amazon-private-brands-pbi-selection-guidance-san-diego"
+  },
+  {
+    "job_title": "Data Scientist, LM Planning, LM Science & Analytics Automation",
+    "employer_name": "Amazon",
+    "job_city": "Bellevue",
+    "job_state": "WA",
+    "job_description": "Data Science job for the role Data Scientist, LM Planning, LM Science & Analytics Automation at Bellevue, WA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10510852/data-scientist-lm-planning-lm-science-analytics-automation",
+    "job_posted_at": "2026-12-04T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-04T03:58:39.697Z",
+    "id": "amazon-data-scientist-lm-planning-lm-science-analytics-automation-bellevue"
+  },
+  {
+    "job_title": "Data Scientist, NACP Analytics, NACP Analytics",
+    "employer_name": "Amazon",
+    "job_city": "Bellevue",
+    "job_state": "WA",
+    "job_description": "Data Science job for the role Data Scientist, NACP Analytics, NACP Analytics at Bellevue, WA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10468289/data-scientist-nacp-analytics-nacp-analytics",
+    "job_posted_at": "2026-12-04T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-04T03:58:39.697Z",
+    "id": "amazon-data-scientist-nacp-analytics-nacp-analytics-bellevue"
   },
   {
     "job_title": "Data Scientist II, Rapid & Rural Logistics (R2L) Analytics",
@@ -127,8 +105,8 @@
     "job_state": "WA",
     "job_description": "Data Science job for the role Data Scientist II, Rapid & Rural Logistics (R2L) Analytics at Bellevue, WA, USA",
     "job_apply_link": "https://amazon.jobs/en-gb/jobs/10476538/data-scientist-ii-rapid-rural-logistics-r2l-analytics",
-    "job_posted_at": "2026-12-03T14:44:15.806Z",
-    "job_posted_at_datetime_utc": "2026-12-03T14:44:15.806Z",
+    "job_posted_at": "2026-12-04T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-04T03:58:39.697Z",
     "id": "amazon-data-scientist-ii-rapid-rural-logistics-r2l-analytics-bellevue"
   },
   {
@@ -138,8 +116,8 @@
     "job_state": "WA",
     "job_description": "Data Science job for the role Applied Scientist, North America Sort Centers, Amazon Transportation Services, North America Sort Centers, Amazon Transportation Services at Bellevue, WA, USA",
     "job_apply_link": "https://amazon.jobs/en-gb/jobs/10592906/applied-scientist-north-america-sort-centers-amazon-transportation-services-north-america-sort-centers-amazon-transportation-services",
-    "job_posted_at": "2026-12-03T14:44:15.806Z",
-    "job_posted_at_datetime_utc": "2026-12-03T14:44:15.806Z",
+    "job_posted_at": "2026-12-04T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-04T03:58:39.697Z",
     "id": "amazon-applied-scientist-north-america-sort-centers-amazon-transportation-services-north-america-sort-centers-amazon-transportation-services-bellevue"
   },
   {
@@ -149,9 +127,53 @@
     "job_state": "WA",
     "job_description": "Data Science job for the role Data Scientist, NA Operations at Bellevue, WA, USA",
     "job_apply_link": "https://amazon.jobs/en-gb/jobs/10610060/data-scientist-na-operations",
-    "job_posted_at": "2026-12-03T14:44:15.806Z",
-    "job_posted_at_datetime_utc": "2026-12-03T14:44:15.806Z",
+    "job_posted_at": "2026-12-04T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-04T03:58:39.697Z",
     "id": "amazon-data-scientist-na-operations-bellevue"
+  },
+  {
+    "job_title": "Ontologist, Product Knowledge",
+    "employer_name": "Amazon",
+    "job_city": "Seattle",
+    "job_state": "WA",
+    "job_description": "Data Science job for the role Ontologist, Product Knowledge at Seattle, WA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10476837/ontologist-product-knowledge",
+    "job_posted_at": "2026-12-04T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-04T03:58:39.697Z",
+    "id": "amazon-ontologist-product-knowledge-seattle"
+  },
+  {
+    "job_title": "Strategic Supply and Inventory Planning Manager",
+    "employer_name": "Amazon",
+    "job_city": "Seattle",
+    "job_state": "WA",
+    "job_description": "Data Science job for the role Strategic Supply and Inventory Planning Manager at Seattle, WA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10620156/strategic-supply-and-inventory-planning-manager",
+    "job_posted_at": "2026-12-04T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-04T03:58:39.697Z",
+    "id": "amazon-strategic-supply-and-inventory-planning-manager-seattle"
+  },
+  {
+    "job_title": "Escalation Manager , Payments and Fraud Prevention Escalations",
+    "employer_name": "Amazon",
+    "job_city": "Seattle",
+    "job_state": "WA",
+    "job_description": "Data Science job for the role Escalation Manager , Payments and Fraud Prevention Escalations at Seattle, WA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10599267/escalation-manager-payments-and-fraud-prevention-escalations",
+    "job_posted_at": "2026-12-04T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-04T03:58:39.697Z",
+    "id": "amazon-escalation-manager-payments-and-fraud-prevention-escalations-seattle"
+  },
+  {
+    "job_title": "Applied Scientist II, US Prime and Marketing Tech",
+    "employer_name": "Amazon",
+    "job_city": "Seattle",
+    "job_state": "WA",
+    "job_description": "Data Science job for the role Applied Scientist II, US Prime and Marketing Tech at Seattle, WA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10594809/applied-scientist-ii-us-prime-and-marketing-tech",
+    "job_posted_at": "2026-12-04T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-04T03:58:39.697Z",
+    "id": "amazon-applied-scientist-ii-us-prime-and-marketing-tech-seattle"
   },
   {
     "job_title": "Applied Scientist",
@@ -160,8 +182,8 @@
     "job_state": "WA",
     "job_description": "Data Science job for the role Applied Scientist at Bellevue, WA, USA",
     "job_apply_link": "https://amazon.jobs/en-gb/jobs/10620020/applied-scientist",
-    "job_posted_at": "2026-12-03T14:44:15.806Z",
-    "job_posted_at_datetime_utc": "2026-12-03T14:44:15.806Z",
+    "job_posted_at": "2026-12-03T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-03T03:58:39.697Z",
     "id": "amazon-applied-scientist-bellevue"
   },
   {
@@ -171,42 +193,9 @@
     "job_state": "WA",
     "job_description": "Data Science job for the role Applied Scientist - Agentic AI, Amazon Fulfillment Technology at Bellevue, WA, USA",
     "job_apply_link": "https://amazon.jobs/en-gb/jobs/10616720/applied-scientist-agentic-ai-amazon-fulfillment-technology",
-    "job_posted_at": "2026-12-02T14:44:15.807Z",
-    "job_posted_at_datetime_utc": "2026-12-02T14:44:15.807Z",
+    "job_posted_at": "2026-12-03T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-03T03:58:39.697Z",
     "id": "amazon-applied-scientist-agentic-ai-amazon-fulfillment-technology-bellevue"
-  },
-  {
-    "job_title": "Software Development Engineer, Ads Data Manager",
-    "employer_name": "Amazon",
-    "job_city": "New York",
-    "job_state": "NY",
-    "job_description": "Data Science job for the role Software Development Engineer, Ads Data Manager at New York, NY, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10618439/software-development-engineer-ads-data-manager",
-    "job_posted_at": "2026-12-01T14:44:15.807Z",
-    "job_posted_at_datetime_utc": "2026-12-01T14:44:15.807Z",
-    "id": "amazon-software-development-engineer-ads-data-manager-new-york"
-  },
-  {
-    "job_title": "Applied Scientist II, Partner Science",
-    "employer_name": "Amazon",
-    "job_city": "New York",
-    "job_state": "NY",
-    "job_description": "Data Science job for the role Applied Scientist II, Partner Science at New York, NY, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10556277/applied-scientist-ii-partner-science",
-    "job_posted_at": "2026-12-01T14:44:15.807Z",
-    "job_posted_at_datetime_utc": "2026-12-01T14:44:15.807Z",
-    "id": "amazon-applied-scientist-ii-partner-science-new-york"
-  },
-  {
-    "job_title": "Applied Scientist, Payments & Fraud Prevention, AWS Payments & Fraud Prevention",
-    "employer_name": "Amazon",
-    "job_city": "New York",
-    "job_state": "NY",
-    "job_description": "Data Science job for the role Applied Scientist, Payments & Fraud Prevention, AWS Payments & Fraud Prevention at New York, NY, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10559482/applied-scientist-payments-fraud-prevention-aws-payments-fraud-prevention",
-    "job_posted_at": "2026-12-01T14:44:15.806Z",
-    "job_posted_at_datetime_utc": "2026-12-01T14:44:15.806Z",
-    "id": "amazon-applied-scientist-payments-fraud-prevention-aws-payments-fraud-prevention-new-york"
   },
   {
     "job_title": "Data Scientist, Global Data & Analytics (GDA) Team",
@@ -215,261 +204,163 @@
     "job_state": "NY",
     "job_description": "Data Science job for the role Data Scientist, Global Data & Analytics (GDA) Team at New York, NY, USA",
     "job_apply_link": "https://amazon.jobs/en-gb/jobs/10606720/data-scientist-global-data-analytics-gda-team",
-    "job_posted_at": "2026-12-01T14:44:15.806Z",
-    "job_posted_at_datetime_utc": "2026-12-01T14:44:15.806Z",
+    "job_posted_at": "2026-12-02T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-02T03:58:39.697Z",
     "id": "amazon-data-scientist-global-data-analytics-gda-team-new-york"
   },
   {
-    "job_title": "Applied Scientist, AWS Identity Threat",
+    "job_title": "Infrastructure TPM, Infra Capacity Delivery",
     "employer_name": "Amazon",
-    "job_city": "Seattle",
-    "job_state": "WA",
-    "job_description": "Data Science job for the role Applied Scientist, AWS Identity Threat at Seattle, WA, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10601001/applied-scientist-aws-identity-threat",
-    "job_posted_at": "2026-12-01T14:44:15.806Z",
-    "job_posted_at_datetime_utc": "2026-12-01T14:44:15.806Z",
-    "id": "amazon-applied-scientist-aws-identity-threat-seattle"
+    "job_city": "Arlington",
+    "job_state": "VA",
+    "job_description": "Data Science job for the role Infrastructure TPM, Infra Capacity Delivery at Arlington, VA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10605919/infrastructure-tpm-infra-capacity-delivery",
+    "job_posted_at": "2026-12-02T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-02T03:58:39.697Z",
+    "id": "amazon-infrastructure-tpm-infra-capacity-delivery-arlington"
   },
   {
-    "job_title": "Data Scientist, Experience Analytics",
+    "job_title": "Software Development Engineer, Ads Data Manager",
     "employer_name": "Amazon",
-    "job_city": "Seattle",
-    "job_state": "WA",
-    "job_description": "Data Science job for the role Data Scientist, Experience Analytics at Seattle, WA, USA",
-    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10580770/data-scientist-experience-analytics",
-    "job_posted_at": "2026-12-01T14:44:15.806Z",
-    "job_posted_at_datetime_utc": "2026-12-01T14:44:15.806Z",
-    "id": "amazon-data-scientist-experience-analytics-seattle"
+    "job_city": "New York",
+    "job_state": "NY",
+    "job_description": "Data Science job for the role Software Development Engineer, Ads Data Manager at New York, NY, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10618439/software-development-engineer-ads-data-manager",
+    "job_posted_at": "2026-12-02T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-02T03:58:39.697Z",
+    "id": "amazon-software-development-engineer-ads-data-manager-new-york"
   },
   {
-    "employer_name": "Google",
-    "job_title": "Senior Software Engineer",
-    "job_city": "Los Angeles",
-    "job_state": "CA",
-    "job_posted_at": "Recently",
-    "job_description": "64 Category: Data Science. Level: corporate_fareGoogle. Posted: Recently. Full Title: Senior Software Engineer, AI/ML",
-    "job_apply_link": "https://www.google.com/about/careers/applications/jobs/results/96632169941607110-senior-software-engineer-aiml?q=%22Data+Science%22&location=United+States&target_level=INTERN_AND_APPRENTICE&target_level=EARLY&target_level=ADVANCED&target_level=MID&degree=MASTERS&degree=ASSOCIATE&degree=BACHELORS&employment_type=TEMPORARY&employment_type=INTERN&employment_type=PART_TIME&employment_type=FULL_TIME&page=4",
-    "id": "google-senior-software-engineer-los-angeles"
+    "job_title": "Software Development Engineer Intern - Summer 2027 (USA)",
+    "employer_name": "Amazon",
+    "job_city": "Arlington",
+    "job_state": "VA",
+    "job_description": "Data Science job for the role Software Development Engineer Intern - Summer 2027 (USA) at Arlington, VA, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10552937/software-development-engineer-intern-summer-2027-usa",
+    "job_posted_at": "2026-12-02T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-02T03:58:39.697Z",
+    "id": "amazon-software-development-engineer-intern-summer-2027-usa-arlington"
   },
   {
-    "employer_name": "ABB",
-    "job_title": "Services Sales Manager",
-    "job_city": "Remote",
-    "job_state": "United States of America",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "Data Science job for the role Services Sales Manager at Remote, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049612/Services-Sales-Manager",
-    "id": "abb-services-sales-manager-remote"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Data Center CoE - Sr. Field Service Technician",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "4 days ago",
-    "job_description": "Data Science job for the role Data Center CoE - Sr. Field Service Technician at Available in one of 51 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00055351/Data-Center-CoE-Sr-Field-Service-Technician",
-    "id": "abb-data-center-coe-sr-field-service-technician-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Gas Insulated Switchgear Commissioning Engineer",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "Data Science job for the role Gas Insulated Switchgear Commissioning Engineer at Available in one of 52 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049613/Gas-Insulated-Switchgear-Commissioning-Engineer",
-    "id": "abb-gas-insulated-switchgear-commissioning-engineer-multiple"
+    "job_title": "Applied Scientist II, Partner Science",
+    "employer_name": "Amazon",
+    "job_city": "New York",
+    "job_state": "NY",
+    "job_description": "Data Science job for the role Applied Scientist II, Partner Science at New York, NY, USA",
+    "job_apply_link": "https://amazon.jobs/en-gb/jobs/10556277/applied-scientist-ii-partner-science",
+    "job_posted_at": "2026-12-02T03:58:39.697Z",
+    "job_posted_at_datetime_utc": "2026-12-02T03:58:39.697Z",
+    "id": "amazon-applied-scientist-ii-partner-science-new-york"
   },
   {
     "employer_name": "ABB",
     "job_title": "Technical Design & Promotion Specialist",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
+    "job_posted_at": "3 weeks ago",
     "job_description": "Data Science job for the role Technical Design & Promotion Specialist at Available in one of 184 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053530/Technical-Design-Promotion-Specialist",
     "id": "abb-technical-design-promotion-specialist-multiple"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Country Corporate Counsel - US",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "5 days ago",
-    "job_description": "Data Science job for the role Country Corporate Counsel - US at Available in one of 37 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00037454/Country-Corporate-Counsel-US",
-    "id": "abb-country-corporate-counsel-us-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Field Service Operations Manager — Data Center Division",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "Data Science job for the role Field Service Operations Manager — Data Center Division at Available in one of 54 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049611/Field-Service-Operations-Manager-—-Data-Center-Division",
-    "id": "abb-field-service-operations-manager-data-center-division-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Sales Engineer",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "4 days ago",
-    "job_description": "Data Science job for the role Sales Engineer at Available in one of 2 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00047891/Sales-Engineer",
-    "id": "abb-sales-engineer-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Service Segment Manager",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "Data Science job for the role Service Segment Manager at Available in one of 3 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054066/Service-Segment-Manager",
-    "id": "abb-service-segment-manager-multiple"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Business Development Manager, Transformers",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "6 days ago",
+    "job_posted_at": "1 week ago",
     "job_description": "Data Science job for the role Business Development Manager, Transformers at Available in one of 184 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054688/Business-Development-Manager-Transformers",
     "id": "abb-business-development-manager-transformers-multiple"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Advisory Inspection Sales Manager",
+    "job_title": "Product Marketing Specialist",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "Data Science job for the role Advisory Inspection Sales Manager at Available in one of 5 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053945/Advisory-Inspection-Sales-Manager",
-    "id": "abb-advisory-inspection-sales-manager-multiple"
+    "job_posted_at": "3 weeks ago",
+    "job_description": "Data Science job for the role Product Marketing Specialist at Available in one of 184 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053527/Product-Marketing-Specialist",
+    "id": "abb-product-marketing-specialist-multiple"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Power BI Intern- Summer",
-    "job_city": "Cary",
-    "job_state": "North Carolina",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "Data Science job for the role Power BI Intern- Summer 2027 at Cary, North Carolina, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00047437/Power-BI-Intern-Summer-2027",
-    "id": "abb-power-bi-intern-summer-cary"
+    "job_title": "Sales Specialist – Continuous Gas Analyzer / CEMS",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "Data Science job for the role Sales Specialist – Continuous Gas Analyzer / CEMS at Available in one of 5 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052814/Sales-Specialist-Continuous-Gas-Analyzer-CEMS",
+    "id": "abb-sales-specialist-continuous-gas-analyzer-cems-multiple"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Digital Twin BIM Drafting Specialist",
-    "job_city": "Pinetops",
-    "job_state": "North Carolina",
+    "job_title": "Senior Field Service Technician",
+    "job_city": "Multiple",
+    "job_state": "Various",
     "job_posted_at": "6 days ago",
-    "job_description": "Data Science job for the role Digital Twin BIM Drafting Specialist at Pinetops, North Carolina, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054713/Digital-Twin-BIM-Drafting-Specialist",
-    "id": "abb-digital-twin-bim-drafting-specialist-pinetops"
+    "job_description": "Data Science job for the role Senior Field Service Technician at Available in one of 5 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00048313/Senior-Field-Service-Technician",
+    "id": "abb-senior-field-service-technician-multiple"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Cybersecurity and Digital Solution Intern-Winter",
-    "job_city": "Saint-Laurent",
-    "job_state": "Quebec",
-    "job_posted_at": "4 days ago",
-    "job_description": "Data Science job for the role Cybersecurity and Digital Solution Intern-Winter 2027 at Saint-Laurent, Quebec, Canada",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054654/Cybersecurity-and-Digital-Solution-Intern-Winter-2027",
-    "id": "abb-cybersecurity-and-digital-solution-intern-winter-saint-laurent"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Product Specialist",
+    "job_title": "Field Service Operations Manager — Data Center Division",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "Data Science job for the role Product Specialist at Available in one of 2 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053519/Product-Specialist",
-    "id": "abb-product-specialist-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Product Specialist",
-    "job_city": "Saint-Jean-sur-Richelieu",
-    "job_state": "Quebec",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "Data Science job for the role Product Specialist at Saint-Jean-sur-Richelieu, Quebec, Canada",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053331/Product-Specialist",
-    "id": "abb-product-specialist-saint-jean-sur-richelieu"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Quality Specialist - SDS (Space & Defense) Projects",
-    "job_city": "Quebec",
-    "job_state": "Quebec",
-    "job_posted_at": "1 week ago",
-    "job_description": "Data Science job for the role Quality Specialist - SDS (Space & Defense) Projects at Quebec, Quebec, Canada",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00036079/Quality-Specialist-SDS-Space-Defense-Projects",
-    "id": "abb-quality-specialist-sds-space-defense-projects-quebec"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Finance & Data Analytics Internship",
-    "job_city": "Apodaca",
-    "job_state": "Nuevo León",
-    "job_posted_at": "3 days ago",
-    "job_description": "Data Science job for the role Finance & Data Analytics Internship at Apodaca, Nuevo León, Mexico",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054262/Finance-Data-Analytics-Internship",
-    "id": "abb-finance-data-analytics-internship-apodaca"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Industrial AI Programming & Manufacturing Systems Specialist",
-    "job_city": "San Luis Potosi",
-    "job_state": "San Luis Potosí",
     "job_posted_at": "2 weeks ago",
-    "job_description": "Data Science job for the role Industrial AI Programming & Manufacturing Systems Specialist at San Luis Potosi, San Luis Potosí, Mexico",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052069/Industrial-AI-Programming-Manufacturing-Systems-Specialist",
-    "id": "abb-industrial-ai-programming-manufacturing-systems-specialist-san-luis-potosi"
+    "job_description": "Data Science job for the role Field Service Operations Manager — Data Center Division at Available in one of 54 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00049611/Field-Service-Operations-Manager-—-Data-Center-Division",
+    "id": "abb-field-service-operations-manager-data-center-division-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Data Center CoE - Sr. Field Service Technician",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "5 days ago",
+    "job_description": "Data Science job for the role Data Center CoE - Sr. Field Service Technician at Available in one of 51 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055351/Data-Center-CoE-Sr-Field-Service-Technician",
+    "id": "abb-data-center-coe-sr-field-service-technician-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Resident Service Technician-Longview WA",
+    "job_city": "Remote",
+    "job_state": "United States of America",
+    "job_posted_at": "1 day ago",
+    "job_description": "Data Science job for the role Resident Service Technician-Longview WA at Remote, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00051800/Resident-Service-Technician-Longview-WA",
+    "id": "abb-resident-service-technician-longview-wa-remote"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Associate Field Service Technician",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "4 weeks ago",
+    "job_description": "Data Science job for the role Associate Field Service Technician at Available in one of 5 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00046428/Associate-Field-Service-Technician",
+    "id": "abb-associate-field-service-technician-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Regional Sales Manager - West Region, Pulp and Paper",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "Data Science job for the role Regional Sales Manager - West Region, Pulp and Paper at Available in one of 7 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00050141/Regional-Sales-Manager-West-Region-Pulp-and-Paper",
+    "id": "abb-regional-sales-manager-west-region-pulp-and-paper-multiple"
   },
   {
     "employer_name": "ABB",
     "job_title": "Business Intelligence Specialist",
     "job_city": "Ciudad de Mexico",
     "job_state": "Ciudad de Mexico",
-    "job_posted_at": "6 days ago",
+    "job_posted_at": "1 week ago",
     "job_description": "Data Science job for the role Business Intelligence Specialist at Ciudad de Mexico, Ciudad de Mexico, Mexico",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054932/Business-Intelligence-Specialist",
     "id": "abb-business-intelligence-specialist-ciudad-de-mexico"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Robotics Global Analytics Audit Manager",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "Data Science job for the role Robotics Global Analytics Audit Manager at Available in one of 3 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00048269/Robotics-Global-Analytics-Audit-Manager",
-    "id": "abb-robotics-global-analytics-audit-manager-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Internship in Machine Learning for Sensing Electronics f/m/d (80-100%)",
-    "job_city": "Baden-Daettwil",
-    "job_state": "Aargau",
-    "job_posted_at": "1 week ago",
-    "job_description": "Data Science job for the role Internship in Machine Learning for Sensing Electronics f/m/d (80-100%) at Baden-Daettwil, Aargau, Switzerland",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00026201/Internship-in-Machine-Learning-for-Sensing-Electronics-f-m-d-80-100",
-    "id": "abb-internship-in-machine-learning-for-sensing-electronics-f-m-d-80-100-baden-daettwil"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "数字化运营实习生-电气",
-    "job_city": "Xiamen",
-    "job_state": "Fujian",
-    "job_posted_at": "6 days ago",
-    "job_description": "Data Science job for the role 数字化运营实习生-电气 at Xiamen, Fujian, China",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00051124/数字化运营实习生-电气",
-    "id": "abb--xiamen"
   },
   {
     "employer_name": "ABB",
@@ -486,7 +377,7 @@
     "job_title": "R&D Operation team_Intern",
     "job_city": "Shanghai",
     "job_state": "Shanghai",
-    "job_posted_at": "5 days ago",
+    "job_posted_at": "6 days ago",
     "job_description": "Data Science job for the role R&D Operation team_Intern at Shanghai, Shanghai, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054287/R-D-Operation-team-Intern",
     "id": "abb-r-d-operation-team_intern-shanghai"
@@ -496,7 +387,7 @@
     "job_title": "Data Scientist (ML/AI Engineer) – Agentic AI",
     "job_city": "Dalmine",
     "job_state": "Bergamo",
-    "job_posted_at": "6 days ago",
+    "job_posted_at": "1 week ago",
     "job_description": "Data Science job for the role Data Scientist (ML/AI Engineer) – Agentic AI at Dalmine, Bergamo, Italy",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053030/Data-Scientist-ML-AI-Engineer-Agentic-AI",
     "id": "abb-data-scientist-ml-ai-engineer-agentic-ai-dalmine"
@@ -506,7 +397,7 @@
     "job_title": "Data Engineer – Industrial Data (OT/IT)",
     "job_city": "Dalmine",
     "job_state": "Bergamo",
-    "job_posted_at": "6 days ago",
+    "job_posted_at": "1 week ago",
     "job_description": "Data Science job for the role Data Engineer – Industrial Data (OT/IT) at Dalmine, Bergamo, Italy",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053027/Data-Engineer-Industrial-Data-OT-IT",
     "id": "abb-data-engineer-industrial-data-ot-it-dalmine"
@@ -516,7 +407,7 @@
     "job_title": "Senior Sales AI Enablement Specialist (flexible location)",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "6 days ago",
+    "job_posted_at": "1 week ago",
     "job_description": "Data Science job for the role Senior Sales AI Enablement Specialist (flexible location) at Available in one of 7 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00050439/Senior-Sales-AI-Enablement-Specialist-flexible-location",
     "id": "abb-senior-sales-ai-enablement-specialist-flexible-location-multiple"
@@ -563,6 +454,36 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "AI Engineering, ERP Intern- Summer",
+    "job_city": "Cary",
+    "job_state": "North Carolina",
+    "job_posted_at": "1 week ago",
+    "job_description": "Data Science job for the role AI Engineering, ERP Intern- Summer 2027 at Cary, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00048711/AI-Engineering-ERP-Intern-Summer-2027",
+    "id": "abb-ai-engineering-erp-intern-summer-cary"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "AI Engineering, Business Systems Intern- Summer",
+    "job_city": "Cary",
+    "job_state": "North Carolina",
+    "job_posted_at": "1 week ago",
+    "job_description": "Data Science job for the role AI Engineering, Business Systems Intern- Summer 2027 at Cary, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00048714/AI-Engineering-Business-Systems-Intern-Summer-2027",
+    "id": "abb-ai-engineering-business-systems-intern-summer-cary"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Industrial AI Programming & Manufacturing Systems Specialist",
+    "job_city": "San Luis Potosi",
+    "job_state": "San Luis Potosí",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "Data Science job for the role Industrial AI Programming & Manufacturing Systems Specialist at San Luis Potosi, San Luis Potosí, Mexico",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052069/Industrial-AI-Programming-Manufacturing-Systems-Specialist",
+    "id": "abb-industrial-ai-programming-manufacturing-systems-specialist-san-luis-potosi"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "ELDS Sales Master Data Analyst",
     "job_city": "Xiamen",
     "job_state": "Fujian",
@@ -596,7 +517,7 @@
     "job_title": "Working student (m/f/d) Tendering & Engineering Motion High Power",
     "job_city": "Mannheim",
     "job_state": "Baden-Wurttemberg",
-    "job_posted_at": "2 weeks ago",
+    "job_posted_at": "3 weeks ago",
     "job_description": "Data Science job for the role Working student (m/f/d) Tendering & Engineering Motion High Power at Mannheim, Baden-Wurttemberg, Germany",
     "job_apply_link": "https://careers.abb/global/en/job/JR00050947/Working-student-m-f-d-Tendering-Engineering-Motion-High-Power",
     "id": "abb-working-student-m-f-d-tendering-engineering-motion-high-power-mannheim"
@@ -616,7 +537,7 @@
     "job_title": "Project manager for Engineering /Sustainability portfolio",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
+    "job_posted_at": "3 weeks ago",
     "job_description": "Data Science job for the role Project manager for Engineering /Sustainability portfolio at Available in one of 2 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00052576/Project-manager-for-Engineering-Sustainability-portfolio",
     "id": "abb-project-manager-for-engineering-sustainability-portfolio-multiple"
@@ -626,17 +547,27 @@
     "job_title": "System analysis & Simulation",
     "job_city": "Västerås",
     "job_state": "Vastmanland County",
-    "job_posted_at": "4 days ago",
+    "job_posted_at": "5 days ago",
     "job_description": "Data Science job for the role System analysis & Simulation at Västerås, Vastmanland County, Sweden",
     "job_apply_link": "https://careers.abb/global/en/job/JR00055532/System-analysis-Simulation",
     "id": "abb-system-analysis-simulation-v-ster-s"
   },
   {
     "employer_name": "ABB",
+    "job_title": "Quality Specialist - SDS (Space & Defense) Projects",
+    "job_city": "Quebec",
+    "job_state": "Quebec",
+    "job_posted_at": "1 week ago",
+    "job_description": "Data Science job for the role Quality Specialist - SDS (Space & Defense) Projects at Quebec, Quebec, Canada",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00036079/Quality-Specialist-SDS-Space-Defense-Projects",
+    "id": "abb-quality-specialist-sds-space-defense-projects-quebec"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "R&D ETP Engineer",
     "job_city": "Shanghai",
     "job_state": "Shanghai",
-    "job_posted_at": "5 days ago",
+    "job_posted_at": "6 days ago",
     "job_description": "Data Science job for the role R&D ETP Engineer at Shanghai, Shanghai, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053626/R-D-ETP-Engineer",
     "id": "abb-r-d-etp-engineer-shanghai"
@@ -653,20 +584,10 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "MSc or BSc Thesis / Internship (m/f/d) AI for Intent-Based Networking",
-    "job_city": "Mannheim",
-    "job_state": "Baden-Wurttemberg",
-    "job_posted_at": "6 weeks ago",
-    "job_description": "Data Science job for the role MSc or BSc Thesis / Internship (m/f/d) AI for Intent-Based Networking at Mannheim, Baden-Wurttemberg, Germany",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00043251/MSc-or-BSc-Thesis-Internship-m-f-d-AI-for-Intent-Based-Networking",
-    "id": "abb-msc-or-bsc-thesis-internship-m-f-d-ai-for-intent-based-networking-mannheim"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "AI Agent Intern-Process AI",
     "job_city": "Shanghai",
     "job_state": "Shanghai",
-    "job_posted_at": "1 week ago",
+    "job_posted_at": "2 weeks ago",
     "job_description": "Data Science job for the role AI Agent Intern-Process AI at Shanghai, Shanghai, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053864/AI-Agent-Intern-Process-AI",
     "id": "abb-ai-agent-intern-process-ai-shanghai"
@@ -683,10 +604,20 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "Power BI Intern- Summer",
+    "job_city": "Cary",
+    "job_state": "North Carolina",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "Data Science job for the role Power BI Intern- Summer 2027 at Cary, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00047437/Power-BI-Intern-Summer-2027",
+    "id": "abb-power-bi-intern-summer-cary"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "Software Engineer (Full Stack / Electrification Service Software)",
     "job_city": "Xiamen",
     "job_state": "Fujian",
-    "job_posted_at": "3 days ago",
+    "job_posted_at": "4 days ago",
     "job_description": "Data Science job for the role Software Engineer (Full Stack / Electrification Service Software) at Xiamen, Fujian, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053489/Software-Engineer-Full-Stack-Electrification-Service-Software",
     "id": "abb-software-engineer-full-stack-electrification-service-software-xiamen"
@@ -706,20 +637,10 @@
     "job_title": "Scrum Master",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "3 days ago",
+    "job_posted_at": "4 days ago",
     "job_description": "Data Science job for the role Scrum Master at Available in one of 5 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053811/Scrum-Master",
     "id": "abb-scrum-master-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Warehouse/Internal Logistics Specialist",
-    "job_city": "Beijing",
-    "job_state": "Beijing",
-    "job_posted_at": "10 months ago",
-    "job_description": "Data Science job for the role Warehouse/Internal Logistics Specialist at Beijing, Beijing, China",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00020246/Warehouse-Internal-Logistics-Specialist",
-    "id": "abb-warehouse-internal-logistics-specialist-beijing"
   },
   {
     "employer_name": "ABB",
@@ -736,10 +657,20 @@
     "job_title": "Category Specialist",
     "job_city": "Xiamen",
     "job_state": "Fujian",
-    "job_posted_at": "5 days ago",
+    "job_posted_at": "6 days ago",
     "job_description": "Data Science job for the role Category Specialist at Xiamen, Fujian, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00037359/Category-Specialist",
     "id": "abb-category-specialist-xiamen"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Warehouse/Internal Logistics Specialist",
+    "job_city": "Beijing",
+    "job_state": "Beijing",
+    "job_posted_at": "10 months ago",
+    "job_description": "Data Science job for the role Warehouse/Internal Logistics Specialist at Beijing, Beijing, China",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00020246/Warehouse-Internal-Logistics-Specialist",
+    "id": "abb-warehouse-internal-logistics-specialist-beijing"
   },
   {
     "employer_name": "ABB",
@@ -750,6 +681,16 @@
     "job_description": "Data Science job for the role Sales Specialist at Chengdu, Sichuan, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00028017/Sales-Specialist",
     "id": "abb-sales-specialist-chengdu"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Product Specialist",
+    "job_city": "Saint-Jean-sur-Richelieu",
+    "job_state": "Quebec",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "Data Science job for the role Product Specialist at Saint-Jean-sur-Richelieu, Quebec, Canada",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053331/Product-Specialist",
+    "id": "abb-product-specialist-saint-jean-sur-richelieu"
   },
   {
     "employer_name": "ABB",
@@ -766,7 +707,7 @@
     "job_title": "(80 -100%) IS Application & Tools Lead",
     "job_city": "Untersiggenthal",
     "job_state": "Aargau",
-    "job_posted_at": "6 days ago",
+    "job_posted_at": "1 week ago",
     "job_description": "Data Science job for the role (80 -100%) IS Application & Tools Lead at Untersiggenthal, Aargau, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00051887/-80-100-IS-Application-Tools-Lead",
     "id": "abb-80-100-is-application-tools-lead-untersiggenthal"
@@ -800,6 +741,16 @@
     "job_description": "Data Science job for the role Modelling and Experimental scientist  80 - 100% (f/m/d) at Baden-Daettwil, Aargau, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00049886/Modelling-and-Experimental-scientist-80-100-f-m-d",
     "id": "abb-modelling-and-experimental-scientist-80-100-f-m-d-baden-daettwil"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Product Specialist",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "Data Science job for the role Product Specialist at Available in one of 2 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053519/Product-Specialist",
+    "id": "abb-product-specialist-multiple"
   },
   {
     "employer_name": "ABB",
@@ -846,19 +797,59 @@
     "job_title": "R&D Software Engineer",
     "job_city": "Beijing",
     "job_state": "Beijing",
-    "job_posted_at": "8 weeks ago",
+    "job_posted_at": "2 months ago",
     "job_description": "Data Science job for the role R&D Software Engineer at Beijing, Beijing, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00043431/R-D-Software-Engineer",
     "id": "abb-r-d-software-engineer-beijing"
   },
   {
     "employer_name": "ABB",
+    "job_title": "Digital Twin BIM Drafting Specialist",
+    "job_city": "Pinetops",
+    "job_state": "North Carolina",
+    "job_posted_at": "1 week ago",
+    "job_description": "Data Science job for the role Digital Twin BIM Drafting Specialist at Pinetops, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054713/Digital-Twin-BIM-Drafting-Specialist",
+    "id": "abb-digital-twin-bim-drafting-specialist-pinetops"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Systems Engineering Intern – Summer",
+    "job_city": "Cleveland",
+    "job_state": "Ohio",
+    "job_posted_at": "1 week ago",
+    "job_description": "Data Science job for the role Systems Engineering Intern – Summer 2027 at Cleveland, Ohio, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00047388/Systems-Engineering-Intern-Summer-2027",
+    "id": "abb-systems-engineering-intern-summer-cleveland"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "Product Quality Control Specialist",
     "job_city": "Xinhui",
     "job_state": "Guangdong",
-    "job_posted_at": "5 days ago",
+    "job_posted_at": "6 days ago",
     "job_description": "Data Science job for the role Product Quality Control Specialist at Xinhui, Guangdong, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054571/Product-Quality-Control-Specialist",
     "id": "abb-product-quality-control-specialist-xinhui"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Business Process Manager - Ecommerce and Digitalization Tools",
+    "job_city": "Mebane",
+    "job_state": "North Carolina",
+    "job_posted_at": "4 weeks ago",
+    "job_description": "Data Science job for the role Business Process Manager - Ecommerce and Digitalization Tools at Mebane, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00042907/Business-Process-Manager-Ecommerce-and-Digitalization-Tools",
+    "id": "abb-business-process-manager-ecommerce-and-digitalization-tools-mebane"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "IS Functional Analyst - ERP Technical Integration and BTP",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "1 week ago",
+    "job_description": "Data Science job for the role IS Functional Analyst - ERP Technical Integration and BTP at Available in one of 4 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00030683/IS-Functional-Analyst-ERP-Technical-Integration-and-BTP",
+    "id": "abb-is-functional-analyst-erp-technical-integration-and-btp-multiple"
   }
 ]
