@@ -1,43 +1,23 @@
 [
   {
     "employer_name": "Arm",
-    "job_title": "SoC Security Architecture",
-    "job_city": "San Diego",
-    "job_state": "California",
+    "job_title": "Graduate Engineer – AI/ML-Driven ASIC Test and Operations Automation",
+    "job_city": "Austin",
+    "job_state": "Texas",
     "job_posted_at": "Recently",
-    "job_description": "Data Science job for the role SoC Security Architecture at San Diego, California",
-    "job_apply_link": "https://careers.arm.com/job/san-diego/soc-security-architecture/33099/98440561984",
-    "id": "arm-soc-security-architecture-san-diego"
+    "job_description": "Data Science job for the role Graduate Engineer – AI/ML-Driven ASIC Test and Operations Automation at Austin, Texas",
+    "job_apply_link": "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
+    "id": "arm-graduate-engineer-ai-ml-driven-asic-test-and-operations-automation-austin"
   },
   {
-    "employer_name": "Arm",
-    "job_title": "Post-Silicon PCIe Characterization Engineer",
-    "job_city": "Chandler",
-    "job_state": "Arizona",
-    "job_posted_at": "Recently",
-    "job_description": "Data Science job for the role Senior Post-Silicon PCIe Characterization Engineer at Chandler, Arizona",
-    "job_apply_link": "https://careers.arm.com/job/chandler/senior-post-silicon-pcie-characterization-engineer/33099/100509410720",
-    "id": "arm-post-silicon-pcie-characterization-engineer-chandler"
-  },
-  {
-    "employer_name": "Arm",
-    "job_title": "SMT Quality Engineer",
-    "job_city": "Taipei",
-    "job_state": "Taiwan",
-    "job_posted_at": "Recently",
-    "job_description": "Data Science job for the role Senior SMT Quality Engineer at Taipei, Taiwan",
-    "job_apply_link": "https://careers.arm.com/job/taipei/senior-smt-quality-engineer/33099/102623958064",
-    "id": "arm-smt-quality-engineer-taipei"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "(Western US) Service Project Manager - Mining and Materials",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "Data Science job for the role (Western US) Service Project Manager - Mining and Materials at Available in one of 4 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00028016/-Western-US-Service-Project-Manager-Mining-and-Materials",
-    "id": "abb-western-us-service-project-manager-mining-and-materials-multiple"
+    "employer_name": "Micron",
+    "job_title": "AI Product Owner",
+    "job_city": "Boise",
+    "job_state": "Idaho",
+    "job_posted_at": "Posted a day ago",
+    "job_description": "Data Science job for the role AI Product Owner at Boise, Idaho, United States of America + 1 more",
+    "job_apply_link": "https://careers.micron.com/careers/job/45919034",
+    "id": "micron-ai-product-owner-boise"
   },
   {
     "employer_name": "ABB",
@@ -51,36 +31,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Data Center CoE - Sr. Field Service Technician",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "6 days ago",
-    "job_description": "Data Science job for the role Data Center CoE - Sr. Field Service Technician at Available in one of 51 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00055351/Data-Center-CoE-Sr-Field-Service-Technician",
-    "id": "abb-data-center-coe-sr-field-service-technician-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Field Service Operations Manager — Data Center Division",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "Data Science job for the role Field Service Operations Manager — Data Center Division at Available in one of 54 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049611/Field-Service-Operations-Manager-—-Data-Center-Division",
-    "id": "abb-field-service-operations-manager-data-center-division-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Proposals Specialist – Industrial / EPC / Data Center",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "2 days ago",
-    "job_description": "Data Science job for the role Proposals Specialist – Industrial / EPC / Data Center at Available in one of 183 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053198/Proposals-Specialist-Industrial-EPC-Data-Center",
-    "id": "abb-proposals-specialist-industrial-epc-data-center-multiple"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Business Development Manager, Transformers",
     "job_city": "Multiple",
     "job_state": "Various",
@@ -88,6 +38,16 @@
     "job_description": "Data Science job for the role Business Development Manager, Transformers at Available in one of 184 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054688/Business-Development-Manager-Transformers",
     "id": "abb-business-development-manager-transformers-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Proposals Specialist – Industrial / EPC / Data Center",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "3 days ago",
+    "job_description": "Data Science job for the role Proposals Specialist – Industrial / EPC / Data Center at Available in one of 183 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053198/Proposals-Specialist-Industrial-EPC-Data-Center",
+    "id": "abb-proposals-specialist-industrial-epc-data-center-multiple"
   },
   {
     "employer_name": "ABB",
@@ -101,33 +61,83 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Water Market Specialist - Metering & AMI",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "Data Science job for the role Water Market Specialist - Metering & AMI at Available in one of 6 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052492/Water-Market-Specialist-Metering-AMI",
-    "id": "abb-water-market-specialist-metering-ami-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Senior Field Service Technician (US-CO)",
+    "job_title": "M&G Field Service Technician",
     "job_city": "Remote",
     "job_state": "United States of America",
-    "job_posted_at": "9 months ago",
-    "job_description": "Data Science job for the role Senior Field Service Technician (US-CO) at Remote, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00022489/Senior-Field-Service-Technician-US-CO",
-    "id": "abb-senior-field-service-technician-us-co-remote"
+    "job_posted_at": "3 days ago",
+    "job_description": "Data Science job for the role M&G Field Service Technician at Remote, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053940/M-G-Field-Service-Technician",
+    "id": "abb-m-g-field-service-technician-remote"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Power BI Intern- Summer",
-    "job_city": "Cary",
-    "job_state": "North Carolina",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "Data Science job for the role Power BI Intern- Summer 2027 at Cary, North Carolina, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00047437/Power-BI-Intern-Summer-2027",
-    "id": "abb-power-bi-intern-summer-cary"
+    "job_title": "HSE Specialist",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "Data Science job for the role HSE Specialist at Available in one of 2 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053770/HSE-Specialist",
+    "id": "abb-hse-specialist-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Associate Field Service Technician",
+    "job_city": "Remote",
+    "job_state": "United States of America",
+    "job_posted_at": "1 day ago",
+    "job_description": "Data Science job for the role Associate Field Service Technician at Remote, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052349/Associate-Field-Service-Technician",
+    "id": "abb-associate-field-service-technician-remote"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Field Application Engineer",
+    "job_city": "Remote",
+    "job_state": "United States of America",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "Data Science job for the role Field Application Engineer at Remote, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00044830/Field-Application-Engineer",
+    "id": "abb-field-application-engineer-remote"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Senior Field Service Technician",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "1 week ago",
+    "job_description": "Data Science job for the role Senior Field Service Technician at Available in one of 5 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00048313/Senior-Field-Service-Technician",
+    "id": "abb-senior-field-service-technician-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Quotations Support Intern - Summer",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "1 week ago",
+    "job_description": "Data Science job for the role Quotations Support Intern - Summer 2027 at Available in one of 4 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00046563/Quotations-Support-Intern-Summer-2027",
+    "id": "abb-quotations-support-intern-summer-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "IS Functional Analyst - ERP Technical Integration and BTP",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "1 week ago",
+    "job_description": "Data Science job for the role IS Functional Analyst - ERP Technical Integration and BTP at Available in one of 4 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00030683/IS-Functional-Analyst-ERP-Technical-Integration-and-BTP",
+    "id": "abb-is-functional-analyst-erp-technical-integration-and-btp-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Systems Engineering Intern – Summer",
+    "job_city": "Cleveland",
+    "job_state": "Ohio",
+    "job_posted_at": "1 week ago",
+    "job_description": "Data Science job for the role Systems Engineering Intern – Summer 2027 at Cleveland, Ohio, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00047388/Systems-Engineering-Intern-Summer-2027",
+    "id": "abb-systems-engineering-intern-summer-cleveland"
   },
   {
     "employer_name": "ABB",
@@ -138,16 +148,6 @@
     "job_description": "Data Science job for the role Digital Twin BIM Drafting Specialist at Pinetops, North Carolina, United States of America",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054713/Digital-Twin-BIM-Drafting-Specialist",
     "id": "abb-digital-twin-bim-drafting-specialist-pinetops"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Business Intelligence Specialist",
-    "job_city": "Ciudad de Mexico",
-    "job_state": "Ciudad de Mexico",
-    "job_posted_at": "1 week ago",
-    "job_description": "Data Science job for the role Business Intelligence Specialist at Ciudad de Mexico, Ciudad de Mexico, Mexico",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054932/Business-Intelligence-Specialist",
-    "id": "abb-business-intelligence-specialist-ciudad-de-mexico"
   },
   {
     "employer_name": "ABB",
@@ -164,7 +164,7 @@
     "job_title": "Product Specialist",
     "job_city": "Saint-Jean-sur-Richelieu",
     "job_state": "Quebec",
-    "job_posted_at": "3 weeks ago",
+    "job_posted_at": "4 weeks ago",
     "job_description": "Data Science job for the role Product Specialist at Saint-Jean-sur-Richelieu, Quebec, Canada",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053331/Product-Specialist",
     "id": "abb-product-specialist-saint-jean-sur-richelieu"
@@ -284,7 +284,7 @@
     "job_title": "AI Software Engineer Intern",
     "job_city": "Shanghai",
     "job_state": "Shanghai",
-    "job_posted_at": "1 week ago",
+    "job_posted_at": "2 weeks ago",
     "job_description": "Data Science job for the role AI Software Engineer Intern at Shanghai, Shanghai, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00052857/AI-Software-Engineer-Intern",
     "id": "abb-ai-software-engineer-intern-shanghai"
@@ -311,16 +311,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Master Data Specialist",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "Data Science job for the role Master Data Specialist at Available in one of 9 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00046522/Master-Data-Specialist",
-    "id": "abb-master-data-specialist-multiple"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Working student (m/f/d) Tendering & Engineering Motion High Power",
     "job_city": "Mannheim",
     "job_state": "Baden-Wurttemberg",
@@ -341,6 +331,16 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "System analysis & Simulation",
+    "job_city": "Västerås",
+    "job_state": "Vastmanland County",
+    "job_posted_at": "1 week ago",
+    "job_description": "Data Science job for the role System analysis & Simulation at Västerås, Vastmanland County, Sweden",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055532/System-analysis-Simulation",
+    "id": "abb-system-analysis-simulation-v-ster-s"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "Project manager for Engineering /Sustainability portfolio",
     "job_city": "Multiple",
     "job_state": "Various",
@@ -351,20 +351,10 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "System analysis & Simulation",
-    "job_city": "Västerås",
-    "job_state": "Vastmanland County",
-    "job_posted_at": "6 days ago",
-    "job_description": "Data Science job for the role System analysis & Simulation at Västerås, Vastmanland County, Sweden",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00055532/System-analysis-Simulation",
-    "id": "abb-system-analysis-simulation-v-ster-s"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Internship - Marketing Data Analyst - Configurator & Digital Tools",
     "job_city": "Dalmine",
     "job_state": "Bergamo",
-    "job_posted_at": "Today",
+    "job_posted_at": "1 day ago",
     "job_description": "Data Science job for the role Internship - Marketing Data Analyst - Configurator & Digital Tools at Dalmine, Bergamo, Italy",
     "job_apply_link": "https://careers.abb/global/en/job/JR00055276/Internship-Marketing-Data-Analyst-Configurator-Digital-Tools",
     "id": "abb-internship-marketing-data-analyst-configurator-digital-tools-dalmine"
@@ -401,26 +391,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Software Engineer (Full Stack / Electrification Service Software)",
-    "job_city": "Xiamen",
-    "job_state": "Fujian",
-    "job_posted_at": "5 days ago",
-    "job_description": "Data Science job for the role Software Engineer (Full Stack / Electrification Service Software) at Xiamen, Fujian, China",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053489/Software-Engineer-Full-Stack-Electrification-Service-Software",
-    "id": "abb-software-engineer-full-stack-electrification-service-software-xiamen"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Firmware Engineer - Algorithm",
-    "job_city": "Shanghai",
-    "job_state": "Shanghai",
-    "job_posted_at": "Today",
-    "job_description": "Data Science job for the role R&D Firmware Engineer - Algorithm at Shanghai, Shanghai, China",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00012425/R-D-Firmware-Engineer-Algorithm",
-    "id": "abb-r-d-firmware-engineer-algorithm-shanghai"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "intern",
     "job_city": "Shanghai",
     "job_state": "Shanghai",
@@ -431,23 +401,33 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Scrum Master",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "5 days ago",
-    "job_description": "Data Science job for the role Scrum Master at Available in one of 5 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053811/Scrum-Master",
-    "id": "abb-scrum-master-multiple"
+    "job_title": "Software Engineer (Full Stack / Electrification Service Software)",
+    "job_city": "Xiamen",
+    "job_state": "Fujian",
+    "job_posted_at": "6 days ago",
+    "job_description": "Data Science job for the role Software Engineer (Full Stack / Electrification Service Software) at Xiamen, Fujian, China",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053489/Software-Engineer-Full-Stack-Electrification-Service-Software",
+    "id": "abb-software-engineer-full-stack-electrification-service-software-xiamen"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Warehouse/Internal Logistics Specialist",
-    "job_city": "Beijing",
-    "job_state": "Beijing",
-    "job_posted_at": "10 months ago",
-    "job_description": "Data Science job for the role Warehouse/Internal Logistics Specialist at Beijing, Beijing, China",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00020246/Warehouse-Internal-Logistics-Specialist",
-    "id": "abb-warehouse-internal-logistics-specialist-beijing"
+    "job_title": "R&D Firmware Engineer - Algorithm",
+    "job_city": "Shanghai",
+    "job_state": "Shanghai",
+    "job_posted_at": "1 day ago",
+    "job_description": "Data Science job for the role R&D Firmware Engineer - Algorithm at Shanghai, Shanghai, China",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00012425/R-D-Firmware-Engineer-Algorithm",
+    "id": "abb-r-d-firmware-engineer-algorithm-shanghai"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Scrum Master",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "6 days ago",
+    "job_description": "Data Science job for the role Scrum Master at Available in one of 5 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053811/Scrum-Master",
+    "id": "abb-scrum-master-multiple"
   },
   {
     "employer_name": "ABB",
@@ -474,10 +454,20 @@
     "job_title": "SAP Authorization / User Access Manager f/m/d (80-100%)",
     "job_city": "Baden-Daettwil",
     "job_state": "Aargau",
-    "job_posted_at": "1 day ago",
+    "job_posted_at": "2 days ago",
     "job_description": "Data Science job for the role SAP Authorization / User Access Manager f/m/d (80-100%) at Baden-Daettwil, Aargau, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00025145/SAP-Authorization-User-Access-Manager-f-m-d-80-100",
     "id": "abb-sap-authorization-user-access-manager-f-m-d-80-100-baden-daettwil"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Warehouse/Internal Logistics Specialist",
+    "job_city": "Beijing",
+    "job_state": "Beijing",
+    "job_posted_at": "10 months ago",
+    "job_description": "Data Science job for the role Warehouse/Internal Logistics Specialist at Beijing, Beijing, China",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00020246/Warehouse-Internal-Logistics-Specialist",
+    "id": "abb-warehouse-internal-logistics-specialist-beijing"
   },
   {
     "employer_name": "ABB",
@@ -494,7 +484,7 @@
     "job_title": "Sales Specialist",
     "job_city": "Shijiazhuang",
     "job_state": "Hebei",
-    "job_posted_at": "2 weeks ago",
+    "job_posted_at": "3 weeks ago",
     "job_description": "Data Science job for the role Sales Specialist at Shijiazhuang, Hebei, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00030124/Sales-Specialist",
     "id": "abb-sales-specialist-shijiazhuang"
@@ -518,16 +508,6 @@
     "job_description": "Data Science job for the role Test Automation Engineer at Hangzhou, Zhejiang, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00050709/Test-Automation-Engineer",
     "id": "abb-test-automation-engineer-hangzhou"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Modelling and Experimental scientist  80 - 100% (f/m/d)",
-    "job_city": "Baden-Daettwil",
-    "job_state": "Aargau",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "Data Science job for the role Modelling and Experimental scientist  80 - 100% (f/m/d) at Baden-Daettwil, Aargau, Switzerland",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00049886/Modelling-and-Experimental-scientist-80-100-f-m-d",
-    "id": "abb-modelling-and-experimental-scientist-80-100-f-m-d-baden-daettwil"
   },
   {
     "employer_name": "ABB",
@@ -584,7 +564,7 @@
     "job_title": "Internship in Materials for Additive Manufacturing f/m/d (80-100%)",
     "job_city": "Baden-Daettwil",
     "job_state": "Aargau",
-    "job_posted_at": "1 day ago",
+    "job_posted_at": "2 days ago",
     "job_description": "Data Science job for the role Internship in Materials for Additive Manufacturing f/m/d (80-100%) at Baden-Daettwil, Aargau, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00055389/Internship-in-Materials-for-Additive-Manufacturing-f-m-d-80-100",
     "id": "abb-internship-in-materials-for-additive-manufacturing-f-m-d-80-100-baden-daettwil"
