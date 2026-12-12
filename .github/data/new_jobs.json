@@ -1,23 +1,43 @@
 [
   {
-    "employer_name": "Google",
-    "job_title": "Senior CPU Silicon Power Lab Engineer",
-    "job_city": "Mountain View",
-    "job_state": "CA",
-    "job_posted_at": "Recently",
-    "job_description": "50 Category: Data Science. Level: corporate_fareGoogle. Posted: Recently. Full Title: Senior CPU Silicon Power Lab Engineer",
-    "job_apply_link": "https://www.google.com/about/careers/applications/jobs/results/115745891100304070-senior-cpu-silicon-power-lab-engineer?q=%22Data+Science%22&location=United+States&target_level=INTERN_AND_APPRENTICE&target_level=EARLY&target_level=ADVANCED&target_level=MID&degree=MASTERS&degree=ASSOCIATE&degree=BACHELORS&employment_type=TEMPORARY&employment_type=INTERN&employment_type=PART_TIME&employment_type=FULL_TIME&page=3",
-    "id": "google-senior-cpu-silicon-power-lab-engineer-mountain-view"
+    "employer_name": "Micron",
+    "job_title": "Photolithography Equipment Owner Engineer",
+    "job_city": "Boise",
+    "job_state": "Idaho",
+    "job_posted_at": "Posted a day ago",
+    "job_description": "Data Science job for the role Senior Photolithography Equipment Owner Engineer at Boise, Idaho, United States of America",
+    "job_apply_link": "https://careers.micron.com/careers/job/46047320",
+    "id": "micron-photolithography-equipment-owner-engineer-boise"
   },
   {
-    "employer_name": "Arm",
-    "job_title": "Software Applications Intern",
-    "job_city": "Taipei",
-    "job_state": "Taiwan",
+    "employer_name": "IBM",
+    "job_title": "Data Science and AI Intern - Austin",
+    "job_city": "Austin",
+    "job_state": "US",
     "job_posted_at": "Recently",
-    "job_description": "Data Science job for the role Software Applications Intern at Taipei, Taiwan",
-    "job_apply_link": "https://careers.arm.com/job/taipei/software-applications-intern/33099/102027382976",
-    "id": "arm-software-applications-intern-taipei"
+    "job_description": "Data Science job for the role Data Science and AI Intern - Austin 2027 at InternshipAustin, US",
+    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149123&source=WEB_Search_NA",
+    "id": "ibm-data-science-and-ai-intern-austin-austin"
+  },
+  {
+    "employer_name": "IBM",
+    "job_title": "Sr. Data Engineer (TS//SCI)",
+    "job_city": "Reston",
+    "job_state": "US",
+    "job_posted_at": "Recently",
+    "job_description": "Data Science job for the role Sr. Data Engineer (TS//SCI) at ProfessionalReston, US",
+    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148606&source=WEB_Search_NA",
+    "id": "ibm-sr-data-engineer-ts-sci-reston"
+  },
+  {
+    "employer_name": "IBM",
+    "job_title": "Recruiter - Federal Consulting",
+    "job_city": "DURHAM",
+    "job_state": "US",
+    "job_posted_at": "Recently",
+    "job_description": "Data Science job for the role Recruiter - Federal Consulting at ProfessionalDURHAM, US",
+    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149130&source=WEB_Search_NA",
+    "id": "ibm-recruiter-federal-consulting-durham"
   },
   {
     "employer_name": "ABB",
@@ -31,10 +51,20 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "Senior Technical Business Developer – Grid Automation",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "1 day ago",
+    "job_description": "Data Science job for the role Senior Technical Business Developer – Grid Automation at Available in one of 183 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00039399/Senior-Technical-Business-Developer-Grid-Automation",
+    "id": "abb-senior-technical-business-developer-grid-automation-multiple"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "Proposals Specialist – Industrial / EPC / Data Center",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "4 days ago",
+    "job_posted_at": "5 days ago",
     "job_description": "Data Science job for the role Proposals Specialist – Industrial / EPC / Data Center at Available in one of 183 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053198/Proposals-Specialist-Industrial-EPC-Data-Center",
     "id": "abb-proposals-specialist-industrial-epc-data-center-multiple"
@@ -61,63 +91,93 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Business Development Manager - Food and Beverage OEM",
+    "job_title": "ELDS MV SWGR Manufacturing/Quality Tester 1st shift",
+    "job_city": "Mebane",
+    "job_state": "North Carolina",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "Data Science job for the role ELDS MV SWGR Manufacturing/Quality Tester 1st shift at Mebane, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053923/ELDS-MV-SWGR-Manufacturing-Quality-Tester-1st-shift",
+    "id": "abb-elds-mv-swgr-manufacturing-quality-tester-1st-shift-mebane"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "ELSP Production Operator 2nd Shift",
+    "job_city": "Mebane",
+    "job_state": "North Carolina",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "Data Science job for the role ELSP Production Operator 2nd Shift at Mebane, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00049014/ELSP-Production-Operator-2nd-Shift",
+    "id": "abb-elsp-production-operator-2nd-shift-mebane"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "ELDS LV SWGR Production Operator 1st shift",
+    "job_city": "Mebane",
+    "job_state": "North Carolina",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "Data Science job for the role ELDS LV SWGR Production Operator 1st shift at Mebane, North Carolina, United States of America",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00051607/ELDS-LV-SWGR-Production-Operator-1st-shift",
+    "id": "abb-elds-lv-swgr-production-operator-1st-shift-mebane"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "R&D Early Career Program (US) 2027 Cohort",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "2 days ago",
-    "job_description": "Data Science job for the role Business Development Manager - Food and Beverage OEM at Available in one of 47 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052291/Business-Development-Manager-Food-and-Beverage-OEM",
-    "id": "abb-business-development-manager-food-and-beverage-oem-multiple"
+    "job_posted_at": "2 weeks ago",
+    "job_description": "Data Science job for the role R&D Early Career Program (US) 2027 Cohort at Available in one of 5 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00047579/R-D-Early-Career-Program-US-2027-Cohort",
+    "id": "abb-r-d-early-career-program-us-2027-cohort-multiple"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Field Service Technician",
-    "job_city": "Remote",
-    "job_state": "United States of America",
-    "job_posted_at": "2 days ago",
-    "job_description": "Data Science job for the role Field Service Technician at Remote, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00046976/Field-Service-Technician",
-    "id": "abb-field-service-technician-remote"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Senior Field Service Technician (West Region)",
-    "job_city": "Remote",
-    "job_state": "United States of America",
-    "job_posted_at": "3 days ago",
-    "job_description": "Data Science job for the role Senior Field Service Technician (West Region) at Remote, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045452/Senior-Field-Service-Technician-West-Region",
-    "id": "abb-senior-field-service-technician-west-region-remote"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Senior Field Service Technician",
-    "job_city": "Multiple",
-    "job_state": "Various",
+    "job_title": "Finance & Data Analytics Internship",
+    "job_city": "Apodaca",
+    "job_state": "Nuevo León",
     "job_posted_at": "1 week ago",
-    "job_description": "Data Science job for the role Senior Field Service Technician at Available in one of 5 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00048313/Senior-Field-Service-Technician",
-    "id": "abb-senior-field-service-technician-multiple"
+    "job_description": "Data Science job for the role Finance & Data Analytics Internship at Apodaca, Nuevo León, Mexico",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054262/Finance-Data-Analytics-Internship",
+    "id": "abb-finance-data-analytics-internship-apodaca"
   },
   {
     "employer_name": "ABB",
-    "job_title": "Senior Field Service Technician (West Region)",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "3 days ago",
-    "job_description": "Data Science job for the role Senior Field Service Technician (West Region) at Available in one of 3 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00045454/Senior-Field-Service-Technician-West-Region",
-    "id": "abb-senior-field-service-technician-west-region-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Data Center CoE - Sr. Field Service Technician",
-    "job_city": "Multiple",
-    "job_state": "Various",
+    "job_title": "Business Intelligence Specialist",
+    "job_city": "Ciudad de Mexico",
+    "job_state": "Ciudad de Mexico",
     "job_posted_at": "1 week ago",
-    "job_description": "Data Science job for the role Data Center CoE - Sr. Field Service Technician at Available in one of 51 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00055351/Data-Center-CoE-Sr-Field-Service-Technician",
-    "id": "abb-data-center-coe-sr-field-service-technician-multiple"
+    "job_description": "Data Science job for the role Business Intelligence Specialist at Ciudad de Mexico, Ciudad de Mexico, Mexico",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054932/Business-Intelligence-Specialist",
+    "id": "abb-business-intelligence-specialist-ciudad-de-mexico"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Robotics Global Analytics Audit Manager",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "Data Science job for the role Robotics Global Analytics Audit Manager at Available in one of 3 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00048269/Robotics-Global-Analytics-Audit-Manager",
+    "id": "abb-robotics-global-analytics-audit-manager-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Internship in Machine Learning for Sensing Electronics f/m/d (80-100%)",
+    "job_city": "Baden-Daettwil",
+    "job_state": "Aargau",
+    "job_posted_at": "1 week ago",
+    "job_description": "Data Science job for the role Internship in Machine Learning for Sensing Electronics f/m/d (80-100%) at Baden-Daettwil, Aargau, Switzerland",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00026201/Internship-in-Machine-Learning-for-Sensing-Electronics-f-m-d-80-100",
+    "id": "abb-internship-in-machine-learning-for-sensing-electronics-f-m-d-80-100-baden-daettwil"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "数字化运营实习生-电气",
+    "job_city": "Xiamen",
+    "job_state": "Fujian",
+    "job_posted_at": "1 week ago",
+    "job_description": "Data Science job for the role 数字化运营实习生-电气 at Xiamen, Fujian, China",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00051124/数字化运营实习生-电气",
+    "id": "abb--xiamen"
   },
   {
     "employer_name": "ABB",
@@ -191,30 +251,10 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "AI Engineering, ERP Intern- Summer",
-    "job_city": "Cary",
-    "job_state": "North Carolina",
-    "job_posted_at": "1 week ago",
-    "job_description": "Data Science job for the role AI Engineering, ERP Intern- Summer 2027 at Cary, North Carolina, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00048711/AI-Engineering-ERP-Intern-Summer-2027",
-    "id": "abb-ai-engineering-erp-intern-summer-cary"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "AI Engineering, Business Systems Intern- Summer",
-    "job_city": "Cary",
-    "job_state": "North Carolina",
-    "job_posted_at": "1 week ago",
-    "job_description": "Data Science job for the role AI Engineering, Business Systems Intern- Summer 2027 at Cary, North Carolina, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00048714/AI-Engineering-Business-Systems-Intern-Summer-2027",
-    "id": "abb-ai-engineering-business-systems-intern-summer-cary"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "(Senior) Scientist (f/m/d): Semantics and Information Modeling",
     "job_city": "Mannheim",
     "job_state": "Baden-Wurttemberg",
-    "job_posted_at": "1 day ago",
+    "job_posted_at": "2 days ago",
     "job_description": "Data Science job for the role (Senior) Scientist (f/m/d): Semantics and Information Modeling at Mannheim, Baden-Wurttemberg, Germany",
     "job_apply_link": "https://careers.abb/global/en/job/JR00055596/-Senior-Scientist-f-m-d-Semantics-and-Information-Modeling",
     "id": "abb-senior-scientist-f-m-d-semantics-and-information-modeling-mannheim"
@@ -271,16 +311,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Quality Specialist - SDS (Space & Defense) Projects",
-    "job_city": "Quebec",
-    "job_state": "Quebec",
-    "job_posted_at": "1 week ago",
-    "job_description": "Data Science job for the role Quality Specialist - SDS (Space & Defense) Projects at Quebec, Quebec, Canada",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00036079/Quality-Specialist-SDS-Space-Defense-Projects",
-    "id": "abb-quality-specialist-sds-space-defense-projects-quebec"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Project manager for Engineering /Sustainability portfolio",
     "job_city": "Multiple",
     "job_state": "Various",
@@ -294,7 +324,7 @@
     "job_title": "Internship - Marketing Data Analyst - Configurator & Digital Tools",
     "job_city": "Dalmine",
     "job_state": "Bergamo",
-    "job_posted_at": "2 days ago",
+    "job_posted_at": "3 days ago",
     "job_description": "Data Science job for the role Internship - Marketing Data Analyst - Configurator & Digital Tools at Dalmine, Bergamo, Italy",
     "job_apply_link": "https://careers.abb/global/en/job/JR00055276/Internship-Marketing-Data-Analyst-Configurator-Digital-Tools",
     "id": "abb-internship-marketing-data-analyst-configurator-digital-tools-dalmine"
@@ -324,7 +354,7 @@
     "job_title": "(Senior) Research Scientist in Industrial Sensor Systems (80% - 100%)  f/m/d",
     "job_city": "Baden-Daettwil",
     "job_state": "Aargau",
-    "job_posted_at": "1 day ago",
+    "job_posted_at": "2 days ago",
     "job_description": "Data Science job for the role (Senior) Research Scientist in Industrial Sensor Systems (80% - 100%)  f/m/d at Baden-Daettwil, Aargau, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00044644/-Senior- Research-Scientist-in Industrial-Sensor-Systems -80-100-f-m-d",
     "id": "abb-senior-research-scientist-in-industrial-sensor-systems-80-100-f-m-d-baden-daettwil"
@@ -341,6 +371,16 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "intern",
+    "job_city": "Shanghai",
+    "job_state": "Shanghai",
+    "job_posted_at": "6 weeks ago",
+    "job_description": "Data Science job for the role intern at Shanghai, Shanghai, China",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00051725/intern",
+    "id": "abb-intern-shanghai"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "Software Engineer (Full Stack / Electrification Service Software)",
     "job_city": "Xiamen",
     "job_state": "Fujian",
@@ -354,20 +394,10 @@
     "job_title": "R&D Firmware Engineer - Algorithm",
     "job_city": "Shanghai",
     "job_state": "Shanghai",
-    "job_posted_at": "2 days ago",
+    "job_posted_at": "3 days ago",
     "job_description": "Data Science job for the role R&D Firmware Engineer - Algorithm at Shanghai, Shanghai, China",
     "job_apply_link": "https://careers.abb/global/en/job/JR00012425/R-D-Firmware-Engineer-Algorithm",
     "id": "abb-r-d-firmware-engineer-algorithm-shanghai"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "intern",
-    "job_city": "Shanghai",
-    "job_state": "Shanghai",
-    "job_posted_at": "6 weeks ago",
-    "job_description": "Data Science job for the role intern at Shanghai, Shanghai, China",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00051725/intern",
-    "id": "abb-intern-shanghai"
   },
   {
     "employer_name": "ABB",
@@ -378,16 +408,6 @@
     "job_description": "Data Science job for the role Scrum Master at Available in one of 5 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053811/Scrum-Master",
     "id": "abb-scrum-master-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Data Management Specialist",
-    "job_city": "Florence",
-    "job_state": "South Carolina",
-    "job_posted_at": "3 days ago",
-    "job_description": "Data Science job for the role Data Management Specialist at Florence, South Carolina, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00055626/Data-Management-Specialist",
-    "id": "abb-data-management-specialist-florence"
   },
   {
     "employer_name": "ABB",
@@ -404,7 +424,7 @@
     "job_title": "SAP Authorization / User Access Manager f/m/d (80-100%)",
     "job_city": "Baden-Daettwil",
     "job_state": "Aargau",
-    "job_posted_at": "3 days ago",
+    "job_posted_at": "4 days ago",
     "job_description": "Data Science job for the role SAP Authorization / User Access Manager f/m/d (80-100%) at Baden-Daettwil, Aargau, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00025145/SAP-Authorization-User-Access-Manager-f-m-d-80-100",
     "id": "abb-sap-authorization-user-access-manager-f-m-d-80-100-baden-daettwil"
@@ -491,26 +511,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Digital Twin BIM Drafting Specialist",
-    "job_city": "Pinetops",
-    "job_state": "North Carolina",
-    "job_posted_at": "1 week ago",
-    "job_description": "Data Science job for the role Digital Twin BIM Drafting Specialist at Pinetops, North Carolina, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054713/Digital-Twin-BIM-Drafting-Specialist",
-    "id": "abb-digital-twin-bim-drafting-specialist-pinetops"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Systems Engineering Intern – Summer",
-    "job_city": "Cleveland",
-    "job_state": "Ohio",
-    "job_posted_at": "1 week ago",
-    "job_description": "Data Science job for the role Systems Engineering Intern – Summer 2027 at Cleveland, Ohio, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00047388/Systems-Engineering-Intern-Summer-2027",
-    "id": "abb-systems-engineering-intern-summer-cleveland"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Product Quality Control Specialist",
     "job_city": "Xinhui",
     "job_state": "Guangdong",
@@ -521,32 +521,682 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Business Process Manager - Ecommerce and Digitalization Tools",
-    "job_city": "Mebane",
-    "job_state": "North Carolina",
-    "job_posted_at": "1 day ago",
-    "job_description": "Data Science job for the role Business Process Manager - Ecommerce and Digitalization Tools at Mebane, North Carolina, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00042907/Business-Process-Manager-Ecommerce-and-Digitalization-Tools",
-    "id": "abb-business-process-manager-ecommerce-and-digitalization-tools-mebane"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Internship in Materials for Additive Manufacturing f/m/d (80-100%)",
     "job_city": "Baden-Daettwil",
     "job_state": "Aargau",
-    "job_posted_at": "3 days ago",
+    "job_posted_at": "4 days ago",
     "job_description": "Data Science job for the role Internship in Materials for Additive Manufacturing f/m/d (80-100%) at Baden-Daettwil, Aargau, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00055389/Internship-in-Materials-for-Additive-Manufacturing-f-m-d-80-100",
     "id": "abb-internship-in-materials-for-additive-manufacturing-f-m-d-80-100-baden-daettwil"
   },
   {
-    "employer_name": "ABB",
-    "job_title": "IS Functional Analyst - ERP Technical Integration and BTP",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "Data Science job for the role IS Functional Analyst - ERP Technical Integration and BTP at Available in one of 4 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00030683/IS-Functional-Analyst-ERP-Technical-Integration-and-BTP",
-    "id": "abb-is-functional-analyst-erp-technical-integration-and-btp-multiple"
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Engineer, Data Engineering",
+    "job_city": "US",
+    "job_state": "CA",
+    "job_posted_at": "Posted Today",
+    "job_description": "Data Science job for the role Staff Engineer, Data Engineering at US, CA, San Jose, Rio Robles",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-San-Jose-Rio-Robles/Staff-Engineer--Data-Engineering_R269987?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-engineer-data-engineering-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Data Scientist – Demand Forecasting (Market Analytics)",
+    "job_city": "2 Locations",
+    "job_state": "",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Lead Data Scientist – Demand Forecasting (Market Analytics) at 2 Locations",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Lead-Data-Scientist---Demand-Forecasting--Market-Analytics-_R263817-1?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-data-scientist-demand-forecasting-market-analytics-2-locations"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Engineer, Research Science Engineering",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 4 Days Ago",
+    "job_description": "Data Science job for the role Senior Engineer, Research Science Engineering at US, MA, Wilmington",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Senior-Engineer--Research-Science-Engineering_R268245-1?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-engineer-research-science-engineering-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Research Science Engineering Intern - Summer",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 24 Days Ago",
+    "job_description": "Data Science job for the role Research Science Engineering Intern - Summer 2027 at US, MA, Wilmington",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Research-Science-Engineering-Intern---Summer-2027_R268072?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-research-science-engineering-intern-summer-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Principal Engineer, Research Science Engineering",
+    "job_city": "US",
+    "job_state": "CA",
+    "job_posted_at": "Posted 16 Days Ago",
+    "job_description": "Data Science job for the role Senior Principal Engineer, Research Science Engineering at US, CA, San Jose, Rio Robles",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-San-Jose-Rio-Robles/Senior-Principal-Engineer--Research-Science-Engineering_R268528?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-principal-engineer-research-science-engineering-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Packaging Engineer",
+    "job_city": "2 Locations",
+    "job_state": "",
+    "job_posted_at": "Posted 23 Days Ago",
+    "job_description": "Data Science job for the role Staff Packaging Engineer at 2 Locations",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Staff-Packaging-Engineer_R268254?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-packaging-engineer-2-locations"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Scientist, Cell Biology",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Senior Scientist, Cell Biology at US, MA, Boston",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Boston/Senior-Scientist--Cell-Biology_R267227?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-scientist-cell-biology-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "AMS CAD Engineer",
+    "job_city": "US",
+    "job_state": "NC",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role AMS CAD Engineer at US, NC, Durham",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-NC-Durham/Research-Science-Engineering_R265913?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-ams-cad-engineer-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Graduate Rotational Development Program – Field Sales Engineer",
+    "job_city": "US",
+    "job_state": "CA",
+    "job_posted_at": "Posted 8 Days Ago",
+    "job_description": "Data Science job for the role Graduate Rotational Development Program – Field Sales Engineer at US, CA, San Diego, Avenue of Science",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-San-Diego-Avenue-of-Science/Graduate-Rotational-Development-Program---Field-Sales-Engineer_R267387?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-graduate-rotational-development-program-field-sales-engineer-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Semiconductor Product Engineer",
+    "job_city": "US",
+    "job_state": "CA",
+    "job_posted_at": "Posted 4 Days Ago",
+    "job_description": "Data Science job for the role Staff Semiconductor Product Engineer at US, CA, Milpitas, Tasman",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-Milpitas-Tasman/Staff-Product-Engineer-Data-Analytics_R268363?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-semiconductor-product-engineer-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Healthcare Algorithms Research Intern",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 24 Days Ago",
+    "job_description": "Data Science job for the role Healthcare Algorithms Research Intern at US, MA, Boston",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Boston/Healthcare-Algorithms-Research-Intern_R268370?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-healthcare-algorithms-research-intern-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Advanced Algorithms Research Intern",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Advanced Algorithms Research Intern at US, MA, Boston",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Boston/Advanced-Algorithms-Research-Intern_R268506?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-advanced-algorithms-research-intern-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Robotics Application Engineer (Physical AI)",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Senior Robotics Application Engineer (Physical AI) at US, MA, Wilmington",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Senior-Engineer--AI-ML-Software_R266704?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-robotics-application-engineer-physical-ai-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "AI/ML Engineer, Time-Series & Sensor Reasoning Models (Lorenz Labs)",
+    "job_city": "2 Locations",
+    "job_state": "",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Principal AI/ML Engineer, Time-Series & Sensor Reasoning Models (Lorenz Labs) at 2 Locations",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-San-Jose-Rio-Robles/Principal-AI-ML-Engineer--Time-Series---Sensor-Reasoning-Models--Lorenz-Labs-_R265560?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-ai-ml-engineer-time-series-sensor-reasoning-models-lorenz-labs-2-locations"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Principal AI/ML Engineer, Time-Series & Sensor Reasoning Models (Lorenz Labs)",
+    "job_city": "2 Locations",
+    "job_state": "",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Senior Principal AI/ML Engineer, Time-Series & Sensor Reasoning Models (Lorenz Labs) at 2 Locations",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-San-Jose-Rio-Robles/Senior-Principal-AI-ML-Engineer--Time-Series---Sensor-Reasoning-Models--Lorenz-Labs-_R265561?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-principal-ai-ml-engineer-time-series-sensor-reasoning-models-lorenz-labs-2-locations"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Equipment Engineering Co-Op GFU (May-Dec)",
+    "job_city": "US",
+    "job_state": "OR",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Equipment Engineering Co-Op GFU (May-Dec) at US, OR, Beaverton",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-OR-Beaverton/Equipment-Engineering-Co-Op-GFU--May-Dec-_R268545?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-equipment-engineering-co-op-gfu-may-dec-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Enterprise Applications Management Intern",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 3 Days Ago",
+    "job_description": "Data Science job for the role Enterprise Applications Management Intern at US, MA, Wilmington",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Enterprise-Applications-Management-Intern_R268553?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-enterprise-applications-management-intern-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Analytical Chemistry & Biomedical Optical Sensing Intern",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 10 Days Ago",
+    "job_description": "Data Science job for the role Analytical Chemistry & Biomedical Optical Sensing Intern at US, MA, Boston",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Boston/Analytical-Chemistry---Biomedical-Optical-Sensing-Intern_R269547?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-analytical-chemistry-biomedical-optical-sensing-intern-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Robot Learning Engineer Intern",
+    "job_city": "US",
+    "job_state": "CA",
+    "job_posted_at": "Posted 18 Days Ago",
+    "job_description": "Data Science job for the role Robot Learning Engineer Intern at US, CA, San Jose, Rio Robles",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-San-Jose-Rio-Robles/Robot-Learning-Engineer-Intern_R269543?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-robot-learning-engineer-intern-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Machine Learning for Computational Sensing Research Intern",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Machine Learning for Computational Sensing Research Intern at US, MA, Boston",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Boston/Machine-Learning-for-Computational-Sensing-Research-Intern_R268371?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-machine-learning-for-computational-sensing-research-intern-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Engineer, Process Sustaining Engineering",
+    "job_city": "US",
+    "job_state": "OR",
+    "job_posted_at": "Posted 7 Days Ago",
+    "job_description": "Data Science job for the role Engineer, Process Sustaining Engineering at US, OR, Beaverton",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-OR-Beaverton/Engineer--Process-Sustaining-Engineering_R269848?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-engineer-process-sustaining-engineering-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Process Sustaining Engineering Manager",
+    "job_city": "US",
+    "job_state": "OR",
+    "job_posted_at": "Posted 4 Days Ago",
+    "job_description": "Data Science job for the role Process Sustaining Engineering Manager at US, OR, Beaverton",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-OR-Beaverton/Process-Sustaining-Engineering-Manager_R269714?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-process-sustaining-engineering-manager-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Engineer, Machine Learning",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 8 Days Ago",
+    "job_description": "Data Science job for the role Senior Engineer, Machine Learning at US, MA, Wilmington",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Senior-Engineer--Machine-Learning_R269689?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-engineer-machine-learning-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Process Development Engineer",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 3 Days Ago",
+    "job_description": "Data Science job for the role Process Development Engineer at US, MA, Chelmsford, Elizabeth",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Chelmsford-Elizabeth/Process-Development-Engineer_R269846?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-process-development-engineer-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Associate Engineer, Industrial Engineering",
+    "job_city": "US",
+    "job_state": "WA",
+    "job_posted_at": "Posted 18 Days Ago",
+    "job_description": "Data Science job for the role Associate Engineer, Industrial Engineering at US, WA, Camas",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-WA-Camas/Associate-Engineer--Industrial-Engineering_R269503-1?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-associate-engineer-industrial-engineering-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Process Engineering Manager",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 22 Days Ago",
+    "job_description": "Data Science job for the role Process Engineering Manager at US, MA, Chelmsford, Alpha",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Chelmsford-Alpha/Process-Engineering-Manager_R269100?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-process-engineering-manager-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "FIB Technician",
+    "job_city": "US",
+    "job_state": "OR",
+    "job_posted_at": "Posted 18 Days Ago",
+    "job_description": "Data Science job for the role FIB Technician 4 at US, OR, Beaverton",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-OR-Beaverton/FIB-Technician-4_R268921?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-fib-technician-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Engineer, Software Support Engineering",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 3 Days Ago",
+    "job_description": "Data Science job for the role Engineer, Software Support Engineering at US, MA, Chelmsford, Alpha",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Chelmsford-Alpha/Engineer--Software-Support-Engineering_R269184-1?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-engineer-software-support-engineering-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Engineer, Embedded Software",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted Today",
+    "job_description": "Data Science job for the role Senior Engineer, Embedded Software at US, MA, Wilmington",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Senior-Engineer--Embedded-Software_R269985?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-engineer-embedded-software-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Engineer, Quality Engineering",
+    "job_city": "US",
+    "job_state": "CA",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Principal Engineer, Quality Engineering at US, CA, Milpitas, Tasman",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-Milpitas-Tasman/Principal-Engineer--Quality-Engineering_R267504?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-engineer-quality-engineering-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Associate Equipment Engineer",
+    "job_city": "2 Locations",
+    "job_state": "",
+    "job_posted_at": "Posted 29 Days Ago",
+    "job_description": "Data Science job for the role Associate Equipment Engineer at 2 Locations",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Associate-Equipment-Engineer_R268923?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-associate-equipment-engineer-2-locations"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Process Engineer",
+    "job_city": "US",
+    "job_state": "OR",
+    "job_posted_at": "Posted 25 Days Ago",
+    "job_description": "Data Science job for the role Process Engineer at US, OR, Beaverton",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-OR-Beaverton/Process-Engineer_R268937?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-process-engineer-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Engineer, Failure Analysis Engineering",
+    "job_city": "US",
+    "job_state": "CA",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Staff Engineer, Failure Analysis Engineering at US, CA, San Jose, Rio Robles",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-San-Jose-Rio-Robles/Staff-Engineer--Failure-Analysis-Engineering_R264006?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-engineer-failure-analysis-engineering-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Failure Analysis Engineer",
+    "job_city": "US",
+    "job_state": "CA",
+    "job_posted_at": "Posted Yesterday",
+    "job_description": "Data Science job for the role Senior Failure Analysis Engineer at US, CA, San Jose, Rio Robles",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-San-Jose-Rio-Robles/Senior-Failu-Analysis-Engineer_R269690?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-failure-analysis-engineer-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Process Sustaining Engineer",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Senior Process Sustaining Engineer at US, MA, Wilmington",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Senior-Process-Sustaining-Engineer_R267263?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-process-sustaining-engineer-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Sr. Packaging Development Engineer",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 23 Days Ago",
+    "job_description": "Data Science job for the role Sr. Packaging Development Engineer at US, MA, Wilmington",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Sr-Packaging-Development-Engineer_R268185?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-sr-packaging-development-engineer-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Process Development Engineering Intern",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted Yesterday",
+    "job_description": "Data Science job for the role Process Development Engineering Intern at US, MA, Chelmsford, Alpha",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Chelmsford-Alpha/Process-Development-Engineering-Intern_R269925?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-process-development-engineering-intern-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "2nd Shift Process Engineering Technician",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role 2nd Shift Process Engineering Technician at US, MA, Chelmsford, Alpha",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Chelmsford-Alpha/XMLNAME-2nd-Shift-Process-Engineering-Technician_R264405?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-2nd-shift-process-engineering-technician-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "2nd Shift Engineering Technician",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 7 Days Ago",
+    "job_description": "Data Science job for the role 2nd Shift Engineering Technician at US, MA, Chelmsford, Alpha",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Chelmsford-Alpha/XMLNAME-2nd-Shift-Engineering-Technician_R264838?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-2nd-shift-engineering-technician-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Associate Product Engineer (Product Development)",
+    "job_city": "2 Locations",
+    "job_state": "",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Associate Product Engineer (Product Development) at 2 Locations",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Associate-Product-Engineer--Product-Development-_R265304?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-associate-product-engineer-product-development-2-locations"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Product Applications Intern",
+    "job_city": "3 Locations",
+    "job_state": "",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Product Applications Intern at 3 Locations",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Product-Applications-Intern_R266140?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-product-applications-intern-3-locations"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Engineer, Reliability Engineering",
+    "job_city": "US",
+    "job_state": "CA",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Staff Engineer, Reliability Engineering at US, CA, Milpitas, Tasman",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-Milpitas-Tasman/Staff-Engineer--Reliability-Engineering_R267505?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-engineer-reliability-engineering-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Product Applications Intern",
+    "job_city": "US",
+    "job_state": "CA",
+    "job_posted_at": "Posted 23 Days Ago",
+    "job_description": "Data Science job for the role Product Applications Intern at US, CA, San Jose, Rio Robles",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-San-Jose-Rio-Robles/Product-Applications-Intern_R269555?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-product-applications-intern-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Embedded Software Engineer Intern",
+    "job_city": "3 Locations",
+    "job_state": "",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Embedded Software Engineer Intern at 3 Locations",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Embedded-Software-Engineer-Intern_R266132?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-embedded-software-engineer-intern-3-locations"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Associate Processing Sustaining Engineer",
+    "job_city": "US",
+    "job_state": "OR",
+    "job_posted_at": "Posted 10 Days Ago",
+    "job_description": "Data Science job for the role Associate Processing Sustaining Engineer at US, OR, Beaverton",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-OR-Beaverton/Associate-Processing-Sustaining-Engineer_R269553?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-associate-processing-sustaining-engineer-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Embedded Software Engineer Intern",
+    "job_city": "US",
+    "job_state": "TX",
+    "job_posted_at": "Posted 23 Days Ago",
+    "job_description": "Data Science job for the role Embedded Software Engineer Intern at US, TX, Austin, Plaza on the Lake",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-TX-Austin-Plaza-on-the-Lake/Embedded-Software-Engineer-Intern_R269548?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-embedded-software-engineer-intern-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Equipment Engineering Intern",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 23 Days Ago",
+    "job_description": "Data Science job for the role Equipment Engineering Intern at US, MA, Wilmington",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Equipment-Engineering-Intern_R269551?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-equipment-engineering-intern-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Associate Equipment Engineer",
+    "job_city": "US",
+    "job_state": "OR",
+    "job_posted_at": "Posted 8 Days Ago",
+    "job_description": "Data Science job for the role Associate Equipment Engineer at US, OR, Beaverton",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-OR-Beaverton/Associate-Equipment-Engineer_R265594?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-associate-equipment-engineer-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Analyst, Manufacturing IT (Camas)",
+    "job_city": "US",
+    "job_state": "WA",
+    "job_posted_at": "Posted 13 Days Ago",
+    "job_description": "Data Science job for the role Analyst, Manufacturing IT (Camas) at US, WA, Camas",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-WA-Camas/Analyst--Manufacturing-IT--Camas-_R265303?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-analyst-manufacturing-it-camas-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Manufacturing Engineer",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 7 Days Ago",
+    "job_description": "Data Science job for the role Manufacturing Engineer at US, MA, Chelmsford, Alpha",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Chelmsford-Alpha/Process-Sustaining-Engineer_R264837?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-manufacturing-engineer-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Principal Program Manager, Enterprise Product Lifecycle Management",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Senior Principal Program Manager, Enterprise Product Lifecycle Management at US, MA, Wilmington",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Enterprise-PLM-Program-Manager_R267268?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-principal-program-manager-enterprise-product-lifecycle-management-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Information Technology Intern",
+    "job_city": "2 Locations",
+    "job_state": "",
+    "job_posted_at": "Posted 23 Days Ago",
+    "job_description": "Data Science job for the role Information Technology Intern at 2 Locations",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Information-Technology-Intern_R269552?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-information-technology-intern-2-locations"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Engineer, Systems Integration Engineering",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Senior Engineer, Systems Integration Engineering at US, MA, Wilmington",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Senior-Engineer--Systems-Integration-Engineering_R268836?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-engineer-systems-integration-engineering-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Process Sustaining Engineering Intern",
+    "job_city": "2 Locations",
+    "job_state": "",
+    "job_posted_at": "Posted 23 Days Ago",
+    "job_description": "Data Science job for the role Process Sustaining Engineering Intern at 2 Locations",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Chelmsford-Alpha/Process-Sustaining-Engineering-Intern_R269554-1?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-process-sustaining-engineering-intern-2-locations"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Signal Processing and Algorithm Engineer",
+    "job_city": "2 Locations",
+    "job_state": "",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Senior Signal Processing and Algorithm Engineer at 2 Locations",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-NJ-Somerset/Senior-Signal-Processing-and-Algorithm-Engineer_R267093?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-signal-processing-and-algorithm-engineer-2-locations"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Associate Field Sales Engineer",
+    "job_city": "US",
+    "job_state": "MI",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Associate Field Sales Engineer at US, MI, Livonia",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MI-Livonia/Associate-Field-Sales-Engineer_R266933?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-associate-field-sales-engineer-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Associate Engineer, Defect Reduction & Yield Enhancement",
+    "job_city": "US",
+    "job_state": "WA",
+    "job_posted_at": "Posted 9 Days Ago",
+    "job_description": "Data Science job for the role Associate Engineer, Defect Reduction & Yield Enhancement at US, WA, Camas",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-WA-Camas/Engineer--Defect-Reduction---Yield-Enhancement_R264914?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-associate-engineer-defect-reduction-yield-enhancement-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Associate Manufacturing Engineer",
+    "job_city": "3 Locations",
+    "job_state": "",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Associate Manufacturing Engineer at 3 Locations",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Associate-Manufacturing-Engineer_R265295?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-associate-manufacturing-engineer-3-locations"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Associate System Integration Engineer",
+    "job_city": "2 Locations",
+    "job_state": "",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Associate System Integration Engineer at 2 Locations",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-NC-Durham/Associate-System-Integration-Engineer_R265285?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-associate-system-integration-engineer-2-locations"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Environmental Health & Safety Engineer",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 28 Days Ago",
+    "job_description": "Data Science job for the role Environmental Health & Safety Engineer at US, MA, Chelmsford, Alpha",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Chelmsford-Alpha/Environmental-Health---Safety-Engineer_R268822?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-environmental-health-safety-engineer-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Semiconductor Packaging Engineer",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Semiconductor Packaging Engineer at US, MA, Wilmington",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Semiconductor-Packaging-Engineer_R263497?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-semiconductor-packaging-engineer-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Engineer, Semi Packaging Engineering",
+    "job_city": "US",
+    "job_state": "CA",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Staff Engineer, Semi Packaging Engineering at US, CA, San Jose, Rio Robles",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-San-Jose-Rio-Robles/Staff-Engineer--Semi-Packaging-Engineering_R267191?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-engineer-semi-packaging-engineering-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Manufacturing Engineer Intern",
+    "job_city": "3 Locations",
+    "job_state": "",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Manufacturing Engineer Intern at 3 Locations",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Manufacturing-Engineer-Intern_R265301?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-manufacturing-engineer-intern-3-locations"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Functional Architect",
+    "job_city": "2 Locations",
+    "job_state": "",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Functional Architect at 2 Locations",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Functional-Architect_R263101?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-functional-architect-2-locations"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Principal Engineer, Silicon Device & Key Product Enablement",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Senior Principal Engineer, Silicon Device & Key Product Enablement at US, MA, Wilmington",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Senior-Principal-Engineer--Process-Development-Engineering_R266394?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-principal-engineer-silicon-device-key-product-enablement-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Cloud Security Engineer, Healthcare Platform",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 30+ Days Ago",
+    "job_description": "Data Science job for the role Staff Cloud Security Engineer, Healthcare Platform at US, MA, Wilmington",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Staff-Software-Engineer---Medical-Devices_R264917?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-cloud-security-engineer-healthcare-platform-us"
+  },
+  {
+    "employer_name": "ANALOG DEVICES",
+    "job_title": "Software Development Engineer",
+    "job_city": "US",
+    "job_state": "MA",
+    "job_posted_at": "Posted 18 Days Ago",
+    "job_description": "Data Science job for the role Senior Software Development Engineer at US, MA, Wilmington",
+    "job_apply_link": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Senior-Software-Development-Engineer_R269156?q=Data+Science&locationCountry=bc33aa3152ec42d4995f4791a106ed09",
+    "id": "analog-devices-software-development-engineer-us"
   }
 ]
