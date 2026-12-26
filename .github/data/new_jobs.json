@@ -1,83 +1,13 @@
 [
   {
-    "employer_name": "IBM",
-    "job_title": "Confluent - Staff Software Developer",
-    "job_city": "Multiple Cities",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Data Science job for the role Confluent - Staff Software Developer at ProfessionalMultiple Cities",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149520&source=WEB_Search_NA",
-    "id": "ibm-confluent-staff-software-developer-multiple-cities"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Confluent - Product Designer: Business Context",
-    "job_city": "Multiple Cities",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Data Science job for the role Confluent - Product Designer: Business Context at ProfessionalMultiple Cities",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146616&source=WEB_Search_NA",
-    "id": "ibm-confluent-product-designer-business-context-multiple-cities"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Salesforce Developer",
-    "job_city": "Washington",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Data Science job for the role Salesforce Developer at ProfessionalWashington, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=151008&source=WEB_Search_NA",
-    "id": "ibm-salesforce-developer-washington"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Package Consultant-SAP EIM",
-    "job_city": "New York",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Data Science job for the role Package Consultant-SAP EIM at ProfessionalNew York, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=150847&source=WEB_Search_NA",
-    "id": "ibm-package-consultant-sap-eim-new-york"
-  },
-  {
-    "employer_name": "IBM",
-    "job_title": "Application Developer-SAP ABAP HANA",
-    "job_city": "New York",
-    "job_state": "US",
-    "job_posted_at": "Recently",
-    "job_description": "Data Science job for the role Application Developer-SAP ABAP HANA at ProfessionalNew York, US",
-    "job_apply_link": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=151012&source=WEB_Search_NA",
-    "id": "ibm-application-developer-sap-abap-hana-new-york"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Senior Technical Business Developer – Grid Automation",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "Data Science job for the role Senior Technical Business Developer – Grid Automation at Available in one of 183 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00039399/Senior-Technical-Business-Developer-Grid-Automation",
-    "id": "abb-senior-technical-business-developer-grid-automation-multiple"
-  },
-  {
     "employer_name": "ABB",
     "job_title": "Account Manager",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "3 days ago",
+    "job_posted_at": "4 days ago",
     "job_description": "Data Science job for the role Account Manager at Available in one of 184 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00057282/Account-Manager",
     "id": "abb-account-manager-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Technical Design & Promotion Specialist",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "Data Science job for the role Technical Design & Promotion Specialist at Available in one of 184 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053530/Technical-Design-Promotion-Specialist",
-    "id": "abb-technical-design-promotion-specialist-multiple"
   },
   {
     "employer_name": "ABB",
@@ -91,6 +21,26 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "Senior Technical Business Developer – Grid Automation",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "Data Science job for the role Senior Technical Business Developer – Grid Automation at Available in one of 183 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00039399/Senior-Technical-Business-Developer-Grid-Automation",
+    "id": "abb-senior-technical-business-developer-grid-automation-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Technical Design & Promotion Specialist",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "1 week ago",
+    "job_description": "Data Science job for the role Technical Design & Promotion Specialist at Available in one of 184 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053530/Technical-Design-Promotion-Specialist",
+    "id": "abb-technical-design-promotion-specialist-multiple"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "Business Development Manager, Transformers",
     "job_city": "Multiple",
     "job_state": "Various",
@@ -98,6 +48,16 @@
     "job_description": "Data Science job for the role Business Development Manager, Transformers at Available in one of 184 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00054688/Business-Development-Manager-Transformers",
     "id": "abb-business-development-manager-transformers-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Proposals Specialist – Industrial / EPC / Data Center",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "Data Science job for the role Proposals Specialist – Industrial / EPC / Data Center at Available in one of 183 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053198/Proposals-Specialist-Industrial-EPC-Data-Center",
+    "id": "abb-proposals-specialist-industrial-epc-data-center-multiple"
   },
   {
     "employer_name": "ABB",
@@ -118,16 +78,6 @@
     "job_description": "Data Science job for the role Business Development Manager - Food and Beverage OEM at Available in one of 47 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00052291/Business-Development-Manager-Food-and-Beverage-OEM",
     "id": "abb-business-development-manager-food-and-beverage-oem-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Proposals Specialist – Industrial / EPC / Data Center",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "Data Science job for the role Proposals Specialist – Industrial / EPC / Data Center at Available in one of 183 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053198/Proposals-Specialist-Industrial-EPC-Data-Center",
-    "id": "abb-proposals-specialist-industrial-epc-data-center-multiple"
   },
   {
     "employer_name": "ABB",
@@ -214,7 +164,7 @@
     "job_title": "Snowflake Data Platform Intern",
     "job_city": "Krakow",
     "job_state": "Lesser Poland",
-    "job_posted_at": "3 days ago",
+    "job_posted_at": "4 days ago",
     "job_description": "Data Science job for the role Snowflake Data Platform Intern at Krakow, Lesser Poland, Poland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00057482/Snowflake-Data-Platform-Intern",
     "id": "abb-snowflake-data-platform-intern-krakow"
@@ -224,7 +174,7 @@
     "job_title": "Business Intelligence Specialist",
     "job_city": "Istanbul",
     "job_state": "Turkey",
-    "job_posted_at": "3 days ago",
+    "job_posted_at": "4 days ago",
     "job_description": "Data Science job for the role Business Intelligence Specialist at Istanbul, Turkey",
     "job_apply_link": "https://careers.abb/global/en/job/JR00056774/Business-Intelligence-Specialist",
     "id": "abb-business-intelligence-specialist-istanbul"
@@ -244,7 +194,7 @@
     "job_title": "Senior AI Engineer – Production Systems",
     "job_city": "Krakow",
     "job_state": "Lesser Poland",
-    "job_posted_at": "4 days ago",
+    "job_posted_at": "5 days ago",
     "job_description": "Data Science job for the role Senior AI Engineer – Production Systems at Krakow, Lesser Poland, Poland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053898/Senior-AI-Engineer-Production-Systems",
     "id": "abb-senior-ai-engineer-production-systems-krakow"
@@ -405,8 +355,8 @@
     "job_city": "Multiple",
     "job_state": "Various",
     "job_posted_at": "3 weeks ago",
-    "job_description": "Data Science job for the role Functional Analyst at Available in one of 2 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054695/Functional-Analyst",
+    "job_description": "Data Science job for the role Functional Analyst at Available in one of 3 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054683/Functional-Analyst",
     "id": "abb-functional-analyst-multiple"
   },
   {
@@ -494,7 +444,7 @@
     "job_title": "Digital Solution Engineering Specialist",
     "job_city": "Frosinone",
     "job_state": "Frosinone",
-    "job_posted_at": "4 days ago",
+    "job_posted_at": "5 days ago",
     "job_description": "Data Science job for the role Digital Solution Engineering Specialist at Frosinone, Frosinone, Italy",
     "job_apply_link": "https://careers.abb/global/en/job/JR00056479/Digital-Solution-Engineering-Specialist",
     "id": "abb-digital-solution-engineering-specialist-frosinone"
@@ -564,7 +514,7 @@
     "job_title": "IS Senior Project Manager f/m/d (80 – 100%)",
     "job_city": "Baden-Daettwil",
     "job_state": "Aargau",
-    "job_posted_at": "3 days ago",
+    "job_posted_at": "4 days ago",
     "job_description": "Data Science job for the role IS Senior Project Manager f/m/d (80 – 100%) at Baden-Daettwil, Aargau, Switzerland",
     "job_apply_link": "https://careers.abb/global/en/job/JR00056122/IS-Senior-Project-Manager-f-m-d-80-100",
     "id": "abb-is-senior-project-manager-f-m-d-80-100-baden-daettwil"
@@ -604,7 +554,7 @@
     "job_title": "Robotics Applications Engineer",
     "job_city": "Clackamas",
     "job_state": "Oregon",
-    "job_posted_at": "1 week ago",
+    "job_posted_at": "2 weeks ago",
     "job_description": "Data Science job for the role Robotics Applications Engineer at Clackamas, Oregon, United States of America",
     "job_apply_link": "https://careers.abb/global/en/job/JR00043436/Robotics-Applications-Engineer",
     "id": "abb-robotics-applications-engineer-clackamas"
