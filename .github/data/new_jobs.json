@@ -51,6 +51,16 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "Business Development Manager - Food and Beverage OEM",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "Data Science job for the role Business Development Manager - Food and Beverage OEM at Available in one of 47 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052291/Business-Development-Manager-Food-and-Beverage-OEM",
+    "id": "abb-business-development-manager-food-and-beverage-oem-multiple"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "Proposals Specialist – Industrial / EPC / Data Center",
     "job_city": "Multiple",
     "job_state": "Various",
@@ -71,23 +81,13 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Business Development Manager - Food and Beverage OEM",
+    "job_title": "Senior Technical Business Developer – Sub-transmission Products",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "Data Science job for the role Business Development Manager - Food and Beverage OEM at Available in one of 47 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00052291/Business-Development-Manager-Food-and-Beverage-OEM",
-    "id": "abb-business-development-manager-food-and-beverage-oem-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Data Center CoE - Sr. Field Service Technician",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "Data Science job for the role Data Center CoE - Sr. Field Service Technician at Available in one of 24 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00055366/Data-Center-CoE-Sr-Field-Service-Technician",
-    "id": "abb-data-center-coe-sr-field-service-technician-multiple"
+    "job_posted_at": "5 days ago",
+    "job_description": "Data Science job for the role Senior Technical Business Developer – Sub-transmission Products at Available in one of 183 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00039388/Senior-Technical-Business-Developer-Sub-transmission-Products",
+    "id": "abb-senior-technical-business-developer-sub-transmission-products-multiple"
   },
   {
     "employer_name": "ABB",
@@ -271,16 +271,6 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Senior Project Engineer – Knowledge Management (KM)",
-    "job_city": "Santiago",
-    "job_state": "Region Metropolitana de Santiago",
-    "job_posted_at": "4 weeks ago",
-    "job_description": "Data Science job for the role Senior Project Engineer – Knowledge Management (KM) at Santiago, Region Metropolitana de Santiago, Chile",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00046561/Senior-Project-Engineer-Knowledge-Management-KM",
-    "id": "abb-senior-project-engineer-knowledge-management-km-santiago"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "R&D Intern- AI data collection",
     "job_city": "Shanghai",
     "job_state": "Shanghai",
@@ -408,16 +398,6 @@
     "job_description": "Data Science job for the role Scrum Master at Available in one of 5 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00053811/Scrum-Master",
     "id": "abb-scrum-master-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "IS Lead Software Developer",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "4 weeks ago",
-    "job_description": "Data Science job for the role IS Lead Software Developer at Available in one of 2 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053951/IS-Lead-Software-Developer",
-    "id": "abb-is-lead-software-developer-multiple"
   },
   {
     "employer_name": "ABB",
