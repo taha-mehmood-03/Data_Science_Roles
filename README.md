@@ -124,26 +124,26 @@
 </details>
 
 <details>
-<summary><h3>🏢 <strong>ABB</strong> (53 positions) 🏢 Top Tech</h3></summary>
+<summary><h3>🏢 <strong>ABB</strong> (52 positions) 🏢 Top Tech</h3></summary>
 
 | Role | Location | Posted | Level | Category | Apply |
 |------|----------|--------|-------|----------|-------|
-| Digital Automation & Control Engineer | Multiple, Various | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00053582/Digital-Automation-Control-Engineer) |
+| Gas Insulated Switchgear Commissioning Engineer | Multiple, Various | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00049613/Gas-Insulated-Switchgear-Commissioning-Engineer) |
 | Account Manager | Multiple, Various | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00057282/Account-Manager) |
-| Technical Design & Promotion Specialist | Multiple, Various | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00053530/Technical-Design-Promotion-Specialist) |
+| Data Center CoE - Sr. Field Service Technician | Multiple, Various | Recently | Senior | Data Science  | [Apply](https://careers.abb/global/en/job/JR00055351/Data-Center-CoE-Sr-Field-Service-Technician) |
+| Digital Automation & Control Engineer | Multiple, Various | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00053582/Digital-Automation-Control-Engineer) |
 | Senior Technical Business Developer – Grid Automation | Multiple, Various | Recently | Senior | Data Science  | [Apply](https://careers.abb/global/en/job/JR00039399/Senior-Technical-Business-Developer-Grid-Automation) |
-| Industrial Growth Leader | Multiple, Various | Recently | Senior | Data Science  | [Apply](https://careers.abb/global/en/job/JR00054562/Industrial-Growth-Leader) |
-| Proposals Specialist – Industrial / EPC / Data Center | Multiple, Various | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00053198/Proposals-Specialist-Industrial-EPC-Data-Center) |
+| Technical Design & Promotion Specialist | Multiple, Various | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00053530/Technical-Design-Promotion-Specialist) |
+| Senior Field Service Technician 🏠 | Remote 🏠 | Recently | Senior | Data Science  | [Apply](https://careers.abb/global/en/job/JR00057006/Senior-Field-Service-Technician) |
 | Business Development Manager - Food and Beverage OEM | Multiple, Various | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00052291/Business-Development-Manager-Food-and-Beverage-OEM) |
+| Proposals Specialist – Industrial / EPC / Data Center | Multiple, Various | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00053198/Proposals-Specialist-Industrial-EPC-Data-Center) |
 | Business Development Manager, Transformers | Multiple, Various | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00054688/Business-Development-Manager-Transformers) |
-| Data Center CoE - Sr. Field Service Technician | Multiple, Various | Recently | Senior | Data Science  | [Apply](https://careers.abb/global/en/job/JR00055366/Data-Center-CoE-Sr-Field-Service-Technician) |
-| Product Marketing Specialist | Multiple, Various | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00053527/Product-Marketing-Specialist) |
-| Product Specialist | Multiple, Various | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00053519/Product-Specialist) |
-| Quality Specialist - SDS (Space & Defense) Projects | Quebec, Quebec | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00036079/Quality-Specialist-SDS-Space-Defense-Projects) |
-| Finance & Data Analytics Internship | Apodaca, Nuevo León | Recently | Entry-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00054262/Finance-Data-Analytics-Internship) |
-| IS Project Specialist | Ramos Arizpe, Coahuila | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00056386/IS-Project-Specialist) |
-| IS Monitoring Framework Lead | Multiple, Various | Recently | Senior | Data Science  | [Apply](https://careers.abb/global/en/job/JR00056097/IS-Monitoring-Framework-Lead) |
+| R&D Senior Engineer | Richmond, Virginia | Recently | Senior | Data Science  | [Apply](https://careers.abb/global/en/job/JR00053926/R-D-Senior-Engineer) |
+| Digital Twin BIM Drafting Specialist | Pinetops, North Carolina | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00054713/Digital-Twin-BIM-Drafting-Specialist) |
 | Business Intelligence Specialist | Ciudad de Mexico, Ciudad de Mexico | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00054932/Business-Intelligence-Specialist) |
+| Product Specialist | Multiple, Various | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00053519/Product-Specialist) |
+| Product Specialist | Saint-Jean-sur-Richelieu, Quebec | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00053331/Product-Specialist) |
+| Quality Specialist - SDS (Space & Defense) Projects | Quebec, Quebec | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00036079/Quality-Specialist-SDS-Space-Defense-Projects) |
 | Snowflake Data Platform Intern | Krakow, Lesser Poland | Recently | Entry-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00057482/Snowflake-Data-Platform-Intern) |
 | Business Intelligence Specialist | Istanbul, Turkey | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00056774/Business-Intelligence-Specialist) |
 | Student Internship: Data & Process Analyst Intern | Krakow, Lesser Poland | Recently | Entry-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00037528/Student-Internship-Data-Process-Analyst-Intern) |
@@ -162,7 +162,6 @@
 | R&D ETP Engineer | Shanghai, Shanghai | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00053626/R-D-ETP-Engineer) |
 | AI Application Engineer | Multiple, Various | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00055965/AI-Application-Engineer) |
 | (Senior) Research Scientist in Industrial Sensor Systems (80% - 100%)  f/m/d | Baden-Daettwil, Aargau | Recently | Senior | Data Science  | [Apply](https://careers.abb/global/en/job/JR00044644/-Senior- Research-Scientist-in Industrial-Sensor-Systems -80-100-f-m-d) |
-| Functional Analyst | Multiple, Various | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00054683/Functional-Analyst) |
 | Software Engineer (Full Stack / Electrification Service Software) | Xiamen, Fujian | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00053489/Software-Engineer-Full-Stack-Electrification-Service-Software) |
 | R&D Firmware Engineer - Algorithm | Shanghai, Shanghai | Recently | Mid-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00012425/R-D-Firmware-Engineer-Algorithm) |
 | intern | Shanghai, Shanghai | Recently | Entry-Level | Data Science  | [Apply](https://careers.abb/global/en/job/JR00051725/intern) |
@@ -219,7 +218,7 @@
 ---
 
 ## 📊 **Live Stats**
-- **🔥 Active Positions**: 145 
+- **🔥 Active Positions**: 144 
 - **🏢 Companies**: 3 elite tech companies
 - **⭐ FAANG+ Jobs**: 70 premium opportunities  
 - **📅 Last Updated**: December 27, 2026
@@ -251,7 +250,7 @@
 
 | Level | Count | Percentage | Top Companies |
 |-------|-------|------------|---------------|
-| 🟢 **Entry-Level** | 11 | 8% | Perfect for new grads |
+| 🟢 **Entry-Level** | 10 | 7% | Perfect for new grads |
 | 🟡 **Mid-Level** | 62 | 43% | 2-5 years experience |
 | 🔴 **Senior** | 72 | 50% | 5+ years experience |
 
@@ -259,7 +258,7 @@
 
 ## 🔍 **Filter by Role Category**
 
-### 💻 **Data Science ** (145 positions)
+### 💻 **Data Science ** (144 positions)
 🟢 Google
 
 ---
@@ -267,7 +266,7 @@
 ## 🌍 **Top Locations**
 
 - **Mountain View, CA**: 25 positions
-- **Multiple, Various**: 19 positions
+- **Multiple, Various**: 16 positions
 - **San Bruno, CA**: 13 positions
 - **Sunnyvale, CA**: 8 positions
 - **New York, NY**: 8 positions
@@ -314,7 +313,7 @@ Spotted an issue or want to suggest improvements?
 
 <div align="center">
 
-**🎯 145 current opportunities from 3 elite companies**
+**🎯 144 current opportunities from 3 elite companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
