@@ -1,26 +1,6 @@
 [
   {
     "employer_name": "ABB",
-    "job_title": "Account Manager",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "6 days ago",
-    "job_description": "Data Science job for the role Account Manager at Available in one of 184 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00057282/Account-Manager",
-    "id": "abb-account-manager-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Digital Automation & Control Engineer",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "Data Science job for the role Digital Automation & Control Engineer at Available in one of 184 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053582/Digital-Automation-Control-Engineer",
-    "id": "abb-digital-automation-control-engineer-multiple"
-  },
-  {
-    "employer_name": "ABB",
     "job_title": "Technical Design & Promotion Specialist",
     "job_city": "Multiple",
     "job_state": "Various",
@@ -41,13 +21,43 @@
   },
   {
     "employer_name": "ABB",
-    "job_title": "Business Development Manager, Transformers",
+    "job_title": "Account Manager",
     "job_city": "Multiple",
     "job_state": "Various",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "Data Science job for the role Business Development Manager, Transformers at Available in one of 184 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054688/Business-Development-Manager-Transformers",
-    "id": "abb-business-development-manager-transformers-multiple"
+    "job_posted_at": "6 days ago",
+    "job_description": "Data Science job for the role Account Manager at Available in one of 184 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00057282/Account-Manager",
+    "id": "abb-account-manager-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Digital Automation & Control Engineer",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "Data Science job for the role Digital Automation & Control Engineer at Available in one of 184 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00053582/Digital-Automation-Control-Engineer",
+    "id": "abb-digital-automation-control-engineer-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Business Development Manager - Food and Beverage OEM",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "Data Science job for the role Business Development Manager - Food and Beverage OEM at Available in one of 47 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00052291/Business-Development-Manager-Food-and-Beverage-OEM",
+    "id": "abb-business-development-manager-food-and-beverage-oem-multiple"
+  },
+  {
+    "employer_name": "ABB",
+    "job_title": "Industrial Growth Leader",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "2 weeks ago",
+    "job_description": "Data Science job for the role Industrial Growth Leader at Available in one of 7 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00054562/Industrial-Growth-Leader",
+    "id": "abb-industrial-growth-leader-multiple"
   },
   {
     "employer_name": "ABB",
@@ -71,6 +81,16 @@
   },
   {
     "employer_name": "ABB",
+    "job_title": "Data Center CoE - Sr. Field Service Technician",
+    "job_city": "Multiple",
+    "job_state": "Various",
+    "job_posted_at": "3 weeks ago",
+    "job_description": "Data Science job for the role Data Center CoE - Sr. Field Service Technician at Available in one of 24 s",
+    "job_apply_link": "https://careers.abb/global/en/job/JR00055366/Data-Center-CoE-Sr-Field-Service-Technician",
+    "id": "abb-data-center-coe-sr-field-service-technician-multiple"
+  },
+  {
+    "employer_name": "ABB",
     "job_title": "Senior Technical Business Developer – Sub-transmission Products",
     "job_city": "Multiple",
     "job_state": "Various",
@@ -78,76 +98,6 @@
     "job_description": "Data Science job for the role Senior Technical Business Developer – Sub-transmission Products at Available in one of 183 s",
     "job_apply_link": "https://careers.abb/global/en/job/JR00039388/Senior-Technical-Business-Developer-Sub-transmission-Products",
     "id": "abb-senior-technical-business-developer-sub-transmission-products-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "R&D Early Career Program (US) 2027 Cohort",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "4 weeks ago",
-    "job_description": "Data Science job for the role R&D Early Career Program (US) 2027 Cohort at Available in one of 5 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00047579/R-D-Early-Career-Program-US-2027-Cohort",
-    "id": "abb-r-d-early-career-program-us-2027-cohort-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Mechanical Engineering Co-op- Summer",
-    "job_city": "Mebane",
-    "job_state": "North Carolina",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "Data Science job for the role Mechanical Engineering Co-op- Summer 2027 at Mebane, North Carolina, United States of America",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00051089/Mechanical-Engineering-Co-op-Summer-2027",
-    "id": "abb-mechanical-engineering-co-op-summer-mebane"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Product Specialist",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "Data Science job for the role Product Specialist at Available in one of 2 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00053519/Product-Specialist",
-    "id": "abb-product-specialist-multiple"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Quality Specialist - SDS (Space & Defense) Projects",
-    "job_city": "Quebec",
-    "job_state": "Quebec",
-    "job_posted_at": "4 weeks ago",
-    "job_description": "Data Science job for the role Quality Specialist - SDS (Space & Defense) Projects at Quebec, Quebec, Canada",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00036079/Quality-Specialist-SDS-Space-Defense-Projects",
-    "id": "abb-quality-specialist-sds-space-defense-projects-quebec"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "Finance & Data Analytics Internship",
-    "job_city": "Apodaca",
-    "job_state": "Nuevo León",
-    "job_posted_at": "3 weeks ago",
-    "job_description": "Data Science job for the role Finance & Data Analytics Internship at Apodaca, Nuevo León, Mexico",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00054262/Finance-Data-Analytics-Internship",
-    "id": "abb-finance-data-analytics-internship-apodaca"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "IS Project Specialist",
-    "job_city": "Ramos Arizpe",
-    "job_state": "Coahuila",
-    "job_posted_at": "2 weeks ago",
-    "job_description": "Data Science job for the role IS Project Specialist at Ramos Arizpe, Coahuila, Mexico",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00056386/IS-Project-Specialist",
-    "id": "abb-is-project-specialist-ramos-arizpe"
-  },
-  {
-    "employer_name": "ABB",
-    "job_title": "IS Monitoring Framework Lead",
-    "job_city": "Multiple",
-    "job_state": "Various",
-    "job_posted_at": "1 week ago",
-    "job_description": "Data Science job for the role IS Monitoring Framework Lead at Available in one of 4 s",
-    "job_apply_link": "https://careers.abb/global/en/job/JR00056097/IS-Monitoring-Framework-Lead",
-    "id": "abb-is-monitoring-framework-lead-multiple"
   },
   {
     "employer_name": "ABB",
